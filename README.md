@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[The Depository Trust & Clearing Corporation (DTCC)](http://www.dtcc.com/)** | **[Business Systems Analysis Analyst](https://jobright.ai/jobs/info/6a889658680f314a29d3cc3b?utm_campaign=Business%20Analyst&utm_source=1103)** | Coppell, TX, United States | Hybrid | Nov 29 |
 | **[Trident Maritime Systems](https://tridentllc.com/)** | **[Business Operations Analyst](https://jobright.ai/jobs/info/6adb0e8e5dc7953215a30d37?utm_campaign=Business%20Analyst&utm_source=1103)** | Arlington, VA, United States | On Site | Nov 29 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Business Manager](https://jobright.ai/jobs/info/6b09c5e60dcf7f64923b52ca?utm_campaign=Business%20Analyst&utm_source=1103)** | Vancouver, BC, Canada | Remote | Nov 29 |
 | **[Centinela Hospital Medical Center](https://www.centinelamed.com)** | **[Business Analyst I](https://jobright.ai/jobs/info/6a578fd221f64463ad359c08?utm_campaign=Business%20Analyst&utm_source=1103)** | Ontario, CA, United States | On Site | Nov 29 |
@@ -99,6 +100,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Technology Business Management Analyst](https://jobright.ai/jobs/info/6b046d78526905eb2bcf6e38?utm_campaign=Business%20Analyst&utm_source=1103)** | Sacramento, CA, United States | Hybrid | Nov 23 |
 | **[New York State Office of Mental Health](https://omh.ny.gov)** | **[Business Systems Analyst 1/Trainee 1/2- Albany (NY HELPS)](https://jobright.ai/jobs/info/6b045c2e566251ad7b861195?utm_campaign=Business%20Analyst&utm_source=1103)** | Albany, NY, United States | On Site | Nov 23 |
 | **[Axios](https://www.axios.com)** | **[Salesforce Business Analyst](https://jobright.ai/jobs/info/6b00f7362ad6cde5ef250568?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC, United States | Remote | Nov 23 |
-| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Nov 23 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Nov 23 |
+| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Nov 23 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Nov 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
