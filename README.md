@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Peraton](https://www.peraton.com/)** | **[Business Process Specialist](https://jobright.ai/jobs/info/6b0d9801f91499900ee57671?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC, United States | On Site | Nov 30 |
 | **[New York State Office of Mental Health](https://omh.ny.gov)** | **[Business Systems Analyst 1 (NY HELPS)](https://jobright.ai/jobs/info/6b0d117f621caf01dbd9afb6?utm_campaign=Business%20Analyst&utm_source=1103)** | Albany, NY, United States | On Site | Nov 29 |
 | ↳ | **[Business Systems Analyst 1/Trainee 1/2- Albany (NY HELPS)](https://jobright.ai/jobs/info/6b0d116339539c788e6d889f?utm_campaign=Business%20Analyst&utm_source=1103)** | Albany, NY, United States | On Site | Nov 29 |
 | ↳ | **[Business Systems Analyst 1/Trainee 1/2 (Executive - Innovation)](https://jobright.ai/jobs/info/6b0d1162a9b4e3977418d78b?utm_campaign=Business%20Analyst&utm_source=1103)** | Albany, NY, United States | On Site | Nov 29 |
@@ -67,8 +68,8 @@ For a complete list, click the following sortable link below:
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Business Manager](https://jobright.ai/jobs/info/6b09c5e60dcf7f64923b52ca?utm_campaign=Business%20Analyst&utm_source=1103)** | Vancouver, BC, Canada | Remote | Nov 29 |
 | **[Centinela Hospital Medical Center](https://www.centinelamed.com)** | **[Business Analyst I](https://jobright.ai/jobs/info/6a578fd221f64463ad359c08?utm_campaign=Business%20Analyst&utm_source=1103)** | Ontario, CA, United States | On Site | Nov 29 |
 | **[Windward Risk Managers](https://www.windwardriskmanagers.com)** | **[Business Analyst I, II, III (Personal & Commercial Residential Insurance)](https://jobright.ai/jobs/info/6aee7589c7498922fe0cce7d?utm_campaign=Business%20Analyst&utm_source=1103)** | Alabama, United States | Remote | Nov 28 |
-| **[Public Consulting Group](http://www.publicconsultinggroup.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6aee3116d20350c7a507a373?utm_campaign=Business%20Analyst&utm_source=1103)** | Hawaii, United States | Remote | Nov 28 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6adbbc235dc7953215a342de?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Nov 28 |
+| **[Public Consulting Group](http://www.publicconsultinggroup.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6adbbc235dc7953215a342de?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Nov 28 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6aee3116d20350c7a507a373?utm_campaign=Business%20Analyst&utm_source=1103)** | Hawaii, United States | Remote | Nov 28 |
 | **[Bobcat Company](https://www.bobcat.com)** | **[Business Analyst Student Experience - Spring 2027 Job Details / Doosan Corp](https://jobright.ai/jobs/info/6af904f048f3528e5a72e9f4?utm_campaign=Business%20Analyst&utm_source=1103)** | West Fargo, ND, United States | On Site | Nov 28 |
 | **[American Express Global Business Travel](https://www.amexglobalbusinesstravel.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae12c10de23f466ec8bcf95?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Nov 28 |
 | **[Mining Remediation Authority](https://plans.miningremediation.co.uk/en/business-plan)** | **[Business Change Analyst](https://jobright.ai/jobs/info/6b0a56dcb80cc2b409d873dd?utm_campaign=Business%20Analyst&utm_source=1103)** | Mansfield, England, United Kingdom | Hybrid | Nov 27 |
@@ -96,6 +97,4 @@ For a complete list, click the following sortable link below:
 | **[CarMax](http://www.carmax.com)** | **[Business Analyst - Strategy & Analytics](https://jobright.ai/jobs/info/6a8ef0bc3ac3a34f92d7ea3d?utm_campaign=Business%20Analyst&utm_source=1103)** | Richmond, VA, United States | On Site | Nov 24 |
 | **[Cargill](https://www.cargill.com/home)** | **[Business Management Associate 2027 - Multiple US Locations](https://jobright.ai/jobs/info/6a776d6f7b3417772adea61e?utm_campaign=Business%20Analyst&utm_source=1103)** | Amarillo, TX, United States | Hybrid | Nov 24 |
 | **[Aretum](https://www.aretum.com)** | **[Business Systems Analyst I](https://jobright.ai/jobs/info/6af7647de3d8d612bf422ec5?utm_campaign=Business%20Analyst&utm_source=1103)** | Vienna, VA, United States | On Site | Nov 24 |
-| **[The Citco Group Limited](https://www.citco.com)** | **[Business Analyst - Client Experience](https://jobright.ai/jobs/info/6b04b6bf2d88b678f1178ef8?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | Hybrid | Nov 23 |
-| **[CVS Health](https://www.cvshealth.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b05dc3e707ad7f35053b5b9?utm_campaign=Business%20Analyst&utm_source=1103)** | Austin, TX, United States | Remote | Nov 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
