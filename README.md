@@ -57,9 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[PwC Canada](https://www.pwc.com/ca/en/)** | **[Salesforce Business Analyst, Associate (Bilingual FR/EN)](https://jobright.ai/jobs/info/6b0e1b90f91499900ee5c52d?utm_campaign=Business%20Analyst&utm_source=1103)** | Montreal, QC, Canada | Hybrid | Nov 30 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Business Manager](https://jobright.ai/jobs/info/6b09c5e60dcf7f64923b52ca?utm_campaign=Business%20Analyst&utm_source=1103)** | Vancouver, BC, Canada | Remote | Nov 30 |
-| **[SpaceX Super Intelligence](https://x.ai)** | **[Business Operations Analyst (Human Data)](https://jobright.ai/jobs/info/6b0dc04c4ecd54c2a7eca77f?utm_campaign=Business%20Analyst&utm_source=1103)** | Palo Alto, CA, United States | On Site | Nov 30 |
 | **[Peraton](https://www.peraton.com/)** | **[Business Process Specialist](https://jobright.ai/jobs/info/6b0d9801f91499900ee57671?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC, United States | On Site | Nov 30 |
+| **[Office of the NYS Comptroller Thomas P. DiNapoli](https://www.osc.ny.gov/common-retirement-fund)** | **[Business Systems Analyst 1, (SG-18), Business Systems Analyst Tr 2 (SG-16), Business Systems Analyst Tr 1 (SG-14) (NYHELPS) Item# 01031](https://jobright.ai/jobs/info/6b0e1837ec821a4c6c714b12?utm_campaign=Business%20Analyst&utm_source=1103)** | Albany, NY, United States | On Site | Nov 30 |
 | **[Advanced Electric Systems](https://advancedelectricsystems.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6afb2d697f9ead6668e9f0ba?utm_campaign=Business%20Analyst&utm_source=1103)** | Lone Tree, CO, United States | On Site | Nov 30 |
 | **[Quanta Services, Inc.](http://www.quantaservices.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6afb2ada04af1c9f075c492b?utm_campaign=Business%20Analyst&utm_source=1103)** | Lone Tree, CO, United States | On Site | Nov 30 |
 | **[State of Oklahoma](https://oklahoma.gov/)** | **[PeopleSoft Business Analyst I](https://jobright.ai/jobs/info/6b0db1c2f91499900ee587c6?utm_campaign=Business%20Analyst&utm_source=1103)** | Oklahoma, United States | On Site | Nov 30 |
