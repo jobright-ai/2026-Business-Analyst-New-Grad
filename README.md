@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b0fdb5c0e58d1ef57a3e5c9?utm_campaign=Business%20Analyst&utm_source=1103)** | Atlanta, GA, United States | On Site | Dec 02 |
+| **[EY](http://www.ey.com)** | **[SDC Business Systems Analyst, Banking Platforms-- Dallas or Alpharetta Job Details / EY](https://jobright.ai/jobs/info/6b0fdd9d6aaa284d4e1fddb3?utm_campaign=Business%20Analyst&utm_source=1103)** | Alpharetta, GA, United States | On Site | Dec 01 |
 | **[State of Ohio](http://ohio.gov/)** | **[Business Process Analyst 1 (20102924)](https://jobright.ai/jobs/info/6b0f27f0e67c242f7793eb49?utm_campaign=Business%20Analyst&utm_source=1103)** | Columbus, OH, United States | On Site | Dec 01 |
 | **[Brown & Brown](https://brown-brown.nl)** | **[Business Systems Analyst III](https://jobright.ai/jobs/info/6b0f63e73537ca63765f714a?utm_campaign=Business%20Analyst&utm_source=1103)** | Ohio, United States | Remote | Dec 01 |
 | **[JRF Ortho](https://jrfortho.org)** | **[Business Coordinator](https://jobright.ai/jobs/info/6b0f62881878ab7c82035573?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 01 |
@@ -94,8 +94,8 @@ For a complete list, click the following sortable link below:
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Associate Business Manager](https://jobright.ai/jobs/info/6acfd28a2cc4e9d17e90aa7e?utm_campaign=Business%20Analyst&utm_source=1103)** | Charlotte, NC, United States | Hybrid | Nov 27 |
 | **[Entegris](http://www.entegris.com)** | **[Business Process Architect Co-Op](https://jobright.ai/jobs/info/6aa16f2aef23570cae243cf0?utm_campaign=Business%20Analyst&utm_source=1103)** | Chaska, MN, United States | On Site | Nov 27 |
 | **[Linamar Corporation](http://www.linamar.com/)** | **[Business Analyst, Junior](https://jobright.ai/jobs/info/6af354b110c7aed778619686?utm_campaign=Business%20Analyst&utm_source=1103)** | Guelph, ON, Canada | On Site | Nov 26 |
-| **[Weill Cornell Medicine](https://careers.weill.cornell.edu)** | **[Business Analyst I, Research Administration](https://jobright.ai/jobs/info/6b04aa53b4933fb9f43603ea?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, New York, United States | On Site | Nov 26 |
-| ↳ | **[Business Analyst I, Research Administration](https://jobright.ai/jobs/info/6ac52b150e027c0f3b3ad456?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, New York, United States | On Site | Nov 26 |
+| **[Weill Cornell Medicine](https://careers.weill.cornell.edu)** | **[Business Analyst I, Research Administration](https://jobright.ai/jobs/info/6ac52b150e027c0f3b3ad456?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, New York, United States | On Site | Nov 26 |
+| ↳ | **[Business Analyst I, Research Administration](https://jobright.ai/jobs/info/6b04aa53b4933fb9f43603ea?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, New York, United States | On Site | Nov 26 |
 | **[Canadian Tire Corporation](https://corp.canadiantire.ca)** | **[Analyst, Business Architecture](https://jobright.ai/jobs/info/6b085d9a0bb3d71a6231accb?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | On Site | Nov 26 |
 | **[DSV - Global Transport and Logistics](http://www.dsv.com)** | **[Business Analyst, Inventory Job Details / DSV](https://jobright.ai/jobs/info/6b00ef72f6ef85c61a50dcd5?utm_campaign=Business%20Analyst&utm_source=1103)** | Summerville, SC, United States | On Site | Nov 26 |
 | **[Janus Henderson Investors](https://www.janushenderson.com/henderson)** | **[Associate Business Architect](https://jobright.ai/jobs/info/6af8331642ae65e2c8f3b6a7?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, Colorado, United States | Hybrid | Nov 26 |
@@ -103,5 +103,4 @@ For a complete list, click the following sortable link below:
 | **[Old National Bank](http://www.oldnational.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b04c23058147eafa2995f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Lake Elmo, MN, United States | On Site | Nov 25 |
 | **[Milbank LLP](http://www.milbank.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6acfa737c9f40bec907fd4ba?utm_campaign=Business%20Analyst&utm_source=1103)** | New York City, NY, United States | Hybrid | Nov 25 |
 | **[EY](http://www.ey.com)** | **[SDC Business Systems Analyst, Banking Platforms-- Dallas or Alpharetta](https://jobright.ai/jobs/info/6af7ddd8cb5a5d4a77fc8bfc?utm_campaign=Business%20Analyst&utm_source=1103)** | Dallas, TX, United States | On Site | Nov 25 |
-| **[United Airlines](https://www.united.com)** | **[Associate Analyst - Operations Performance & Analytics](https://jobright.ai/jobs/info/6b070fcc6c5083822fdc65b1?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | Hybrid | Nov 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
