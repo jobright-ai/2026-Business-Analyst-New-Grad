@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b0fa3947f9bce3d56c5bbea?utm_campaign=Business%20Analyst&utm_source=1103)** | Atlanta, GA, United States | On Site | Dec 01 |
 | **[State of Ohio](http://ohio.gov/)** | **[Business Process Analyst 1 (20102924)](https://jobright.ai/jobs/info/6b0f27f0e67c242f7793eb49?utm_campaign=Business%20Analyst&utm_source=1103)** | Columbus, OH, United States | On Site | Dec 01 |
 | **[Brown & Brown](https://brown-brown.nl)** | **[Business Systems Analyst III](https://jobright.ai/jobs/info/6b0f63e73537ca63765f714a?utm_campaign=Business%20Analyst&utm_source=1103)** | Ohio, United States | Remote | Dec 01 |
 | **[JRF Ortho](https://jrfortho.org)** | **[Business Coordinator](https://jobright.ai/jobs/info/6b0f62881878ab7c82035573?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 01 |
@@ -86,8 +85,8 @@ For a complete list, click the following sortable link below:
 | **[The Depository Trust & Clearing Corporation (DTCC)](http://www.dtcc.com/)** | **[Business Systems Analysis Analyst](https://jobright.ai/jobs/info/6a889658680f314a29d3cc3b?utm_campaign=Business%20Analyst&utm_source=1103)** | Coppell, TX, United States | Hybrid | Nov 29 |
 | **[Centinela Hospital Medical Center](https://www.centinelamed.com)** | **[Business Analyst I](https://jobright.ai/jobs/info/6a578fd221f64463ad359c08?utm_campaign=Business%20Analyst&utm_source=1103)** | Ontario, CA, United States | On Site | Nov 29 |
 | **[Windward Risk Managers](https://www.windwardriskmanagers.com)** | **[Business Analyst I, II, III (Personal & Commercial Residential Insurance)](https://jobright.ai/jobs/info/6aee7589c7498922fe0cce7d?utm_campaign=Business%20Analyst&utm_source=1103)** | Alabama, United States | Remote | Nov 28 |
-| **[Public Consulting Group](http://www.publicconsultinggroup.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6adbbc235dc7953215a342de?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Nov 28 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6aee3116d20350c7a507a373?utm_campaign=Business%20Analyst&utm_source=1103)** | Hawaii, United States | Remote | Nov 28 |
+| **[Public Consulting Group](http://www.publicconsultinggroup.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6aee3116d20350c7a507a373?utm_campaign=Business%20Analyst&utm_source=1103)** | Hawaii, United States | Remote | Nov 28 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6adbbc235dc7953215a342de?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Nov 28 |
 | **[Bobcat Company](https://www.bobcat.com)** | **[Business Analyst Student Experience - Spring 2027 Job Details / Doosan Corp](https://jobright.ai/jobs/info/6af904f048f3528e5a72e9f4?utm_campaign=Business%20Analyst&utm_source=1103)** | West Fargo, ND, United States | On Site | Nov 28 |
 | **[Mining Remediation Authority](https://plans.miningremediation.co.uk/en/business-plan)** | **[Business Change Analyst](https://jobright.ai/jobs/info/6b0a56dcb80cc2b409d873dd?utm_campaign=Business%20Analyst&utm_source=1103)** | Mansfield, England, United Kingdom | Hybrid | Nov 27 |
 | **[Central Michigan University](http://www.cmich.edu/)** | **[BUSINESS PROCESS ANALYST I/II/III/SR](https://jobright.ai/jobs/info/6afea48821364a3788bcf24d?utm_campaign=Business%20Analyst&utm_source=1103)** | Mount Pleasant, MI, United States | Hybrid | Nov 27 |
@@ -104,5 +103,4 @@ For a complete list, click the following sortable link below:
 | **[Milbank LLP](http://www.milbank.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6acfa737c9f40bec907fd4ba?utm_campaign=Business%20Analyst&utm_source=1103)** | New York City, NY, United States | Hybrid | Nov 25 |
 | **[EY](http://www.ey.com)** | **[SDC Business Systems Analyst, Banking Platforms-- Dallas or Alpharetta](https://jobright.ai/jobs/info/6af7ddd8cb5a5d4a77fc8bfc?utm_campaign=Business%20Analyst&utm_source=1103)** | Dallas, TX, United States | On Site | Nov 25 |
 | **[United Airlines](https://www.united.com)** | **[Associate Analyst - Operations Performance & Analytics](https://jobright.ai/jobs/info/6b070fcc6c5083822fdc65b1?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | Hybrid | Nov 25 |
-| **[New York State Office of Mental Health](https://omh.ny.gov)** | **[Business Systems Analyst 1/Trainee 1/2 (Executive - Innovation)](https://jobright.ai/jobs/info/6b06ea930cb1362925cf12df?utm_campaign=Business%20Analyst&utm_source=1103)** | White Plains, NY, United States | Hybrid | Nov 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
