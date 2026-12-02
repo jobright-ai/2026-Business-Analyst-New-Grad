@@ -57,7 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b1038390e58d1ef57a3fcd6?utm_campaign=Business%20Analyst&utm_source=1103)** | Atlanta, GA, United States | On Site | Dec 02 |
+| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b1046420e58d1ef57a40750?utm_campaign=Business%20Analyst&utm_source=1103)** | Atlanta, GA, United States | On Site | Dec 02 |
+| **[Building Service 32BJ Benefit Funds](https://www.32bjfunds.org)** | **[Business Analyst I](https://jobright.ai/jobs/info/6b103e7e6aaa284d4e1ff8ea?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 02 |
+| **[Blackhawk Network](http://www.blackhawknetwork.com)** | **[Procurement Analyst I](https://jobright.ai/jobs/info/6b103e450e58d1ef57a4013f?utm_campaign=Business%20Analyst&utm_source=1103)** | Coppell, TX, United States | Hybrid | Dec 02 |
+| **[Willow Processing](https://www.willowprocessing.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b103dfc0e58d1ef57a400f7?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 02 |
+| **[Medline](http://www.medline.com/home.jsp)** | **[Business Analyst Associate](https://jobright.ai/jobs/info/6af3426e10c7aed778618805?utm_campaign=Business%20Analyst&utm_source=1103)** | Northfield, IL, United States | Hybrid | Dec 02 |
 | **[Code First Girls](http://www.codefirstgirls.org.uk)** | **[Business Analyst (Government)](https://jobright.ai/jobs/info/6b1025444594df9bdec1a755?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 02 |
 | **[HM Prison and Probation Service](http://www.gov.uk/hmpps)** | **[Business Administrator - HMP Hull (Ref: 24811)](https://jobright.ai/jobs/info/6b10046d0e58d1ef57a3ecd3?utm_campaign=Business%20Analyst&utm_source=1103)** | Kingston upon Hull, England, United Kingdom | On Site | Dec 02 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Business Analyst, Functional Transformation](https://jobright.ai/jobs/info/6b10295f2359c0f0a54e87d9?utm_campaign=Business%20Analyst&utm_source=1103)** | Philadelphia, PA, United States | Hybrid | Dec 02 |
