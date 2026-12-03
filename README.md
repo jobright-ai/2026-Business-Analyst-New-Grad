@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b110a5c21c4a2a667e955b7?utm_campaign=Business%20Analyst&utm_source=1103)** | Atlanta, GA, United States | On Site | Dec 02 |
+| **[Acosta](http://www.acosta.com/Home.aspx)** | **[Business Manager](https://jobright.ai/jobs/info/6b09c5e60dcf7f64923b52ca?utm_campaign=Business%20Analyst&utm_source=1103)** | Vancouver, BC, Canada | Remote | Dec 02 |
 | **[Torentify](https://torentify.com/)** | **[Entry Level Business Analyst (Remote)](https://jobright.ai/jobs/info/6b10f227277b2b5c22f4a50b?utm_campaign=Business%20Analyst&utm_source=1103)** | Gaithersburg, MD, United States | Remote | Dec 02 |
 | **[Anduril Industries](https://www.anduril.com)** | **[2027 Early Career Business Operations Analyst](https://jobright.ai/jobs/info/6ad92e91e4b94611ab853f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Costa Mesa, CA, United States | On Site | Dec 02 |
 | **[Softheon](http://softheon.com)** | **[Business Operations Analyst I](https://jobright.ai/jobs/info/6b108eaa47161f4e18f5d193?utm_campaign=Business%20Analyst&utm_source=1103)** | New Jersey, United States | Remote | Dec 02 |
@@ -93,7 +95,6 @@ For a complete list, click the following sortable link below:
 | **[ICE](https://www.ice-clean.com)** | **[Business Analyst - Retail Data](https://jobright.ai/jobs/info/6b0ebff7b92357529f91dd1f?utm_campaign=Business%20Analyst&utm_source=1103)** | Totton, England, United Kingdom | On Site | Dec 01 |
 | **[PwC Canada](https://www.pwc.com/ca/en/)** | **[Salesforce Business Analyst, Associate (Bilingual FR/EN)](https://jobright.ai/jobs/info/6b0e1b90f91499900ee5c52d?utm_campaign=Business%20Analyst&utm_source=1103)** | Montreal, QC, Canada | Hybrid | Nov 30 |
 | **[Transport for London](http://tfl.gov.uk)** | **[Business Analysis B&D Level 4 Apprenticeship Job Details / TfL, GLA or OPDC](https://jobright.ai/jobs/info/6b10bb6854b2ba99e32cc7a6?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Nov 30 |
-| **[Acosta](http://www.acosta.com/Home.aspx)** | **[Business Manager](https://jobright.ai/jobs/info/6b09c5e60dcf7f64923b52ca?utm_campaign=Business%20Analyst&utm_source=1103)** | Vancouver, BC, Canada | Remote | Nov 30 |
 | **[Peraton](https://www.peraton.com/)** | **[Business Process Specialist](https://jobright.ai/jobs/info/6b0d9801f91499900ee57671?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC, United States | On Site | Nov 30 |
 | **[Office of the NYS Comptroller Thomas P. DiNapoli](https://www.osc.ny.gov/common-retirement-fund)** | **[Business Systems Analyst 1, (SG-18), Business Systems Analyst Tr 2 (SG-16), Business Systems Analyst Tr 1 (SG-14) (NYHELPS) Item# 01031](https://jobright.ai/jobs/info/6b0e1837ec821a4c6c714b12?utm_campaign=Business%20Analyst&utm_source=1103)** | Albany, NY, United States | On Site | Nov 30 |
 | **[Advanced Electric Systems](https://advancedelectricsystems.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6afb2d697f9ead6668e9f0ba?utm_campaign=Business%20Analyst&utm_source=1103)** | Lone Tree, CO, United States | On Site | Nov 30 |
