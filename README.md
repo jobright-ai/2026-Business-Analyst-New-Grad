@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Torentify](https://torentify.com/)** | **[Entry Level Business Analyst (Remote)](https://jobright.ai/jobs/info/6b10f227277b2b5c22f4a50b?utm_campaign=Business%20Analyst&utm_source=1103)** | Gaithersburg, MD, United States | Remote | Dec 02 |
 | **[Anduril Industries](https://www.anduril.com)** | **[2027 Early Career Business Operations Analyst](https://jobright.ai/jobs/info/6ad92e91e4b94611ab853f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Costa Mesa, CA, United States | On Site | Dec 02 |
 | **[Softheon](http://softheon.com)** | **[Business Operations Analyst I](https://jobright.ai/jobs/info/6b108eaa47161f4e18f5d193?utm_campaign=Business%20Analyst&utm_source=1103)** | New Jersey, United States | Remote | Dec 02 |
 | ↳ | **[Business Operations Analyst I](https://jobright.ai/jobs/info/6b108dc66429fb42eecf9ab3?utm_campaign=Business%20Analyst&utm_source=1103)** | Georgia, United States | Remote | Dec 02 |
@@ -114,9 +115,7 @@ For a complete list, click the following sortable link below:
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Associate Business Manager](https://jobright.ai/jobs/info/6acfd28a2cc4e9d17e90aa7e?utm_campaign=Business%20Analyst&utm_source=1103)** | Charlotte, NC, United States | Hybrid | Nov 27 |
 | **[Entegris](http://www.entegris.com)** | **[Business Process Architect Co-Op](https://jobright.ai/jobs/info/6aa16f2aef23570cae243cf0?utm_campaign=Business%20Analyst&utm_source=1103)** | Chaska, MN, United States | On Site | Nov 27 |
 | **[Linamar Corporation](http://www.linamar.com/)** | **[Business Analyst, Junior](https://jobright.ai/jobs/info/6af354b110c7aed778619686?utm_campaign=Business%20Analyst&utm_source=1103)** | Guelph, ON, Canada | On Site | Nov 26 |
-| **[Weill Cornell Medicine](https://careers.weill.cornell.edu)** | **[Business Analyst I, Research Administration](https://jobright.ai/jobs/info/6b04aa53b4933fb9f43603ea?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, New York, United States | On Site | Nov 26 |
-| ↳ | **[Business Analyst I, Research Administration](https://jobright.ai/jobs/info/6ac52b150e027c0f3b3ad456?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, New York, United States | On Site | Nov 26 |
+| **[Weill Cornell Medicine](https://careers.weill.cornell.edu)** | **[Business Analyst I, Research Administration](https://jobright.ai/jobs/info/6ac52b150e027c0f3b3ad456?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, New York, United States | On Site | Nov 26 |
+| ↳ | **[Business Analyst I, Research Administration](https://jobright.ai/jobs/info/6b04aa53b4933fb9f43603ea?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, New York, United States | On Site | Nov 26 |
 | **[Canadian Tire Corporation](https://corp.canadiantire.ca)** | **[Analyst, Business Architecture](https://jobright.ai/jobs/info/6b085d9a0bb3d71a6231accb?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | On Site | Nov 26 |
-| **[DSV - Global Transport and Logistics](http://www.dsv.com)** | **[Business Analyst, Inventory Job Details / DSV](https://jobright.ai/jobs/info/6b00ef72f6ef85c61a50dcd5?utm_campaign=Business%20Analyst&utm_source=1103)** | Summerville, SC, United States | On Site | Nov 26 |
-| **[Janus Henderson Investors](https://www.janushenderson.com/henderson)** | **[Associate Business Architect](https://jobright.ai/jobs/info/6af8331642ae65e2c8f3b6a7?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, Colorado, United States | Hybrid | Nov 26 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
