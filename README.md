@@ -57,8 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b116d39a7230599b17d7d8b?utm_campaign=Business%20Analyst&utm_source=1103)** | Atlanta, GA, United States | On Site | Dec 03 |
 | **[LMP Group](http://www.lmp-group.co.uk)** | **[Level 3 Business Administrator Apprenticeship](https://jobright.ai/jobs/info/6b1163e13e3468f6f3db6720?utm_campaign=Business%20Analyst&utm_source=1103)** | Wembley, England, United Kingdom | On Site | Dec 03 |
-| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b115f1aa7230599b17d79f9?utm_campaign=Business%20Analyst&utm_source=1103)** | Atlanta, GA, United States | On Site | Dec 03 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Business Analyst, Functional Transformation](https://jobright.ai/jobs/info/6b113c53a82eed946e87799a?utm_campaign=Business%20Analyst&utm_source=1103)** | Princeton, NJ, United States | Hybrid | Dec 03 |
 | **[Linamar Corporation](http://www.linamar.com/)** | **[Business Analyst, Junior](https://jobright.ai/jobs/info/6af354b110c7aed778619686?utm_campaign=Business%20Analyst&utm_source=1103)** | Guelph, ON, Canada | On Site | Dec 02 |
 | **[PNC](http://www.pnc.com)** | **[Business Analyst--Workforce Strategies](https://jobright.ai/jobs/info/6b1067b60e58d1ef57a42802?utm_campaign=Business%20Analyst&utm_source=1103)** | Pittsburgh, PA, United States | On Site | Dec 02 |
