@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b10d28c21c4a2a667e948d0?utm_campaign=Business%20Analyst&utm_source=1103)** | Atlanta, GA, United States | On Site | Dec 02 |
 | **[Anduril Industries](https://www.anduril.com)** | **[2027 Early Career Business Operations Analyst](https://jobright.ai/jobs/info/6ad92e91e4b94611ab853f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Costa Mesa, CA, United States | On Site | Dec 02 |
 | **[Softheon](http://softheon.com)** | **[Business Operations Analyst I](https://jobright.ai/jobs/info/6b108eaa47161f4e18f5d193?utm_campaign=Business%20Analyst&utm_source=1103)** | New Jersey, United States | Remote | Dec 02 |
 | ↳ | **[Business Operations Analyst I](https://jobright.ai/jobs/info/6b108dc66429fb42eecf9ab3?utm_campaign=Business%20Analyst&utm_source=1103)** | Georgia, United States | Remote | Dec 02 |
@@ -65,6 +66,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Business Operations Analyst I](https://jobright.ai/jobs/info/6b108a0747161f4e18f5ce81?utm_campaign=Business%20Analyst&utm_source=1103)** | Florida, United States | Remote | Dec 02 |
 | **[The MIL Corporation](https://www.milcorp.com/)** | **[Business Analysis, Junior Analyst](https://jobright.ai/jobs/info/6b1067dd2359c0f0a54eb7e1?utm_campaign=Business%20Analyst&utm_source=1103)** | Charleston, SC, United States | On Site | Dec 02 |
 | **[Supernova Technology™](https://www.supernovacompanies.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6a39b70e1232144fb156d020?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL | On Site | Dec 02 |
+| **[Central Michigan University](http://www.cmich.edu/)** | **[BUSINESS PROCESS ANALYST I/II/III/SR](https://jobright.ai/jobs/info/6afea48821364a3788bcf24d?utm_campaign=Business%20Analyst&utm_source=1103)** | Mount Pleasant, MI, United States | Hybrid | Dec 02 |
 | **[Building Service 32BJ Benefit Funds](https://www.32bjfunds.org)** | **[Business Analyst I](https://jobright.ai/jobs/info/6b103e7e6aaa284d4e1ff8ea?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 02 |
 | **[SpaceX](https://www.spacex.com)** | **[Business Operations Analyst, Aviation (Starlink)](https://jobright.ai/jobs/info/6afcf1efe8a9612f4e0dd301?utm_campaign=Business%20Analyst&utm_source=1103)** | Woodinville, WA, United States | On Site | Dec 02 |
 | **[The Wonderful Company](http://www.wonderful.com/)** | **[Analyst](https://jobright.ai/jobs/info/6abaddb87220f52e62ae8b4d?utm_campaign=Business%20Analyst&utm_source=1103)** | Lost Hills, CA, United States | On Site | Dec 02 |
@@ -110,7 +112,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6aee3116d20350c7a507a373?utm_campaign=Business%20Analyst&utm_source=1103)** | Hawaii, United States | Remote | Nov 28 |
 | **[Bobcat Company](https://www.bobcat.com)** | **[Business Analyst Student Experience - Spring 2027 Job Details / Doosan Corp](https://jobright.ai/jobs/info/6af904f048f3528e5a72e9f4?utm_campaign=Business%20Analyst&utm_source=1103)** | West Fargo, ND, United States | On Site | Nov 28 |
 | **[Mining Remediation Authority](https://plans.miningremediation.co.uk/en/business-plan)** | **[Business Change Analyst](https://jobright.ai/jobs/info/6b0a56dcb80cc2b409d873dd?utm_campaign=Business%20Analyst&utm_source=1103)** | Mansfield, England, United Kingdom | Hybrid | Nov 27 |
-| **[Central Michigan University](http://www.cmich.edu/)** | **[BUSINESS PROCESS ANALYST I/II/III/SR](https://jobright.ai/jobs/info/6afea48821364a3788bcf24d?utm_campaign=Business%20Analyst&utm_source=1103)** | Mount Pleasant, MI, United States | Hybrid | Nov 27 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Associate Business Manager](https://jobright.ai/jobs/info/6acfd28a2cc4e9d17e90aa7e?utm_campaign=Business%20Analyst&utm_source=1103)** | Charlotte, NC, United States | Hybrid | Nov 27 |
 | **[Entegris](http://www.entegris.com)** | **[Business Process Architect Co-Op](https://jobright.ai/jobs/info/6aa16f2aef23570cae243cf0?utm_campaign=Business%20Analyst&utm_source=1103)** | Chaska, MN, United States | On Site | Nov 27 |
 | **[Linamar Corporation](http://www.linamar.com/)** | **[Business Analyst, Junior](https://jobright.ai/jobs/info/6af354b110c7aed778619686?utm_campaign=Business%20Analyst&utm_source=1103)** | Guelph, ON, Canada | On Site | Nov 26 |
