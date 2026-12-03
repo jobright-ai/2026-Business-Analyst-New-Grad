@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[WM](https://www.wm.com/)** | **[Business Analyst I](https://jobright.ai/jobs/info/6b11bf06a7230599b17dbf06?utm_campaign=Business%20Analyst&utm_source=1103)** | Windsor, CT, United States | Hybrid | Dec 03 |
+| **[Peraton](https://www.peraton.com/)** | **[Business Systems Analyst](https://jobright.ai/jobs/info/6b11c518ffcc4a68edc52411?utm_campaign=Business%20Analyst&utm_source=1103)** | Texas, United States | Remote | Dec 03 |
 | **[Worldgate, llc](https://worldgatellc.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b11bb38a7230599b17dbd52?utm_campaign=Business%20Analyst&utm_source=1103)** | Philadelphia, PA, United States | On Site | Dec 03 |
 | **[Activate Consulting](http://www.activate.com)** | **[2027 Business Analyst](https://jobright.ai/jobs/info/6a6b5cc6ca1f9338465f9df1?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | On Site | Dec 03 |
 | **[Infosys](http://www.infosys.com)** | **[Clinical LS Business Analyst](https://jobright.ai/jobs/info/6af63fa179862a378dcf2315?utm_campaign=Business%20Analyst&utm_source=1103)** | Hartford, CT, United States | On Site | Dec 03 |
@@ -76,8 +76,9 @@ For a complete list, click the following sortable link below:
 | **[PNC](http://www.pnc.com)** | **[Business Analyst--Workforce Strategies](https://jobright.ai/jobs/info/6b1067b60e58d1ef57a42802?utm_campaign=Business%20Analyst&utm_source=1103)** | Pittsburgh, PA, United States | On Site | Dec 02 |
 | **[Wipro](https://www.wipro.com/)** | **[BUSINESS ANALYST L3](https://jobright.ai/jobs/info/6b11b71fa7230599b17dba70?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 02 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Business Manager](https://jobright.ai/jobs/info/6b09c5e60dcf7f64923b52ca?utm_campaign=Business%20Analyst&utm_source=1103)** | Vancouver, BC, Canada | Remote | Dec 02 |
+| **[ICF](https://www.icf.com)** | **[Jr Technical Business Analyst](https://jobright.ai/jobs/info/6b11d4c216fb26a9adf2ca7e?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 02 |
+| **[Clark Construction Group](https://www.clarkconstruction.com)** | **[Summer Associate - Business Analyst](https://jobright.ai/jobs/info/6b11c710ffcc4a68edc524e0?utm_campaign=Business%20Analyst&utm_source=1103)** | Alexandria, VA, United States | On Site | Dec 02 |
 | **[Anduril Industries](https://www.anduril.com)** | **[2027 Early Career Business Operations Analyst](https://jobright.ai/jobs/info/6ad92e91e4b94611ab853f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Costa Mesa, CA, United States | On Site | Dec 02 |
-| **[Softheon](http://softheon.com)** | **[Business Operations Analyst I](https://jobright.ai/jobs/info/6b108b1c6429fb42eecf993b?utm_campaign=Business%20Analyst&utm_source=1103)** | New Jersey, United States | Remote | Dec 02 |
 | **[The MIL Corporation](https://www.milcorp.com/)** | **[Business Analysis, Junior Analyst](https://jobright.ai/jobs/info/6b1067dd2359c0f0a54eb7e1?utm_campaign=Business%20Analyst&utm_source=1103)** | Charleston, SC, United States | On Site | Dec 02 |
 | **[Supernova Technology™](https://www.supernovacompanies.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6a39b70e1232144fb156d020?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL | On Site | Dec 02 |
 | **[Central Michigan University](http://www.cmich.edu/)** | **[BUSINESS PROCESS ANALYST I/II/III/SR](https://jobright.ai/jobs/info/6afea48821364a3788bcf24d?utm_campaign=Business%20Analyst&utm_source=1103)** | Mount Pleasant, MI, United States | Hybrid | Dec 02 |
