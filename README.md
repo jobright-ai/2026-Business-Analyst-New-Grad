@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Reyes Holdings](http://www.reyesholdings.com/)** | **[Finance Technology Business Analyst (Agile Delivery Specialist)](https://jobright.ai/jobs/info/6b1199a33a8d78505c9bc30a?utm_campaign=Business%20Analyst&utm_source=1103)** | Niles, Illinois, United States | Remote | Dec 03 |
 | **[LMP Group](http://www.lmp-group.co.uk)** | **[Level 3 Business Administrator Apprenticeship](https://jobright.ai/jobs/info/6b1163e13e3468f6f3db6720?utm_campaign=Business%20Analyst&utm_source=1103)** | Wembley, England, United Kingdom | On Site | Dec 03 |
 | **[Janus Henderson Investors](https://www.janushenderson.com/henderson)** | **[Associate Business Architect](https://jobright.ai/jobs/info/6af8331642ae65e2c8f3b6a7?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, Colorado, United States | Hybrid | Dec 03 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Business Analyst, Functional Transformation](https://jobright.ai/jobs/info/6b0f1e9d9494bbeafd9b0a28?utm_campaign=Business%20Analyst&utm_source=1103)** | Morristown, NJ, United States | On Site | Dec 03 |
@@ -64,6 +65,7 @@ For a complete list, click the following sortable link below:
 | **[Linamar Corporation](http://www.linamar.com/)** | **[Business Analyst, Junior](https://jobright.ai/jobs/info/6af354b110c7aed778619686?utm_campaign=Business%20Analyst&utm_source=1103)** | Guelph, ON, Canada | On Site | Dec 02 |
 | **[PNC](http://www.pnc.com)** | **[Business Analyst--Workforce Strategies](https://jobright.ai/jobs/info/6b1067b60e58d1ef57a42802?utm_campaign=Business%20Analyst&utm_source=1103)** | Pittsburgh, PA, United States | On Site | Dec 02 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Business Manager](https://jobright.ai/jobs/info/6b09c5e60dcf7f64923b52ca?utm_campaign=Business%20Analyst&utm_source=1103)** | Vancouver, BC, Canada | Remote | Dec 02 |
+| **[Centene Corporation](http://centene.com)** | **[Business Analyst I Claims](https://jobright.ai/jobs/info/6b119383ffcc4a68edc4f3bd?utm_campaign=Business%20Analyst&utm_source=1103)** | Kansas, United States | Remote | Dec 02 |
 | **[Anduril Industries](https://www.anduril.com)** | **[2027 Early Career Business Operations Analyst](https://jobright.ai/jobs/info/6ad92e91e4b94611ab853f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Costa Mesa, CA, United States | On Site | Dec 02 |
 | **[Softheon](http://softheon.com)** | **[Business Operations Analyst I](https://jobright.ai/jobs/info/6b108eaa47161f4e18f5d193?utm_campaign=Business%20Analyst&utm_source=1103)** | New Jersey, United States | Remote | Dec 02 |
 | ↳ | **[Business Operations Analyst I](https://jobright.ai/jobs/info/6b108dc66429fb42eecf9ab3?utm_campaign=Business%20Analyst&utm_source=1103)** | Georgia, United States | Remote | Dec 02 |
