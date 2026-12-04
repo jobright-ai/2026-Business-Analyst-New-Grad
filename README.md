@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Canadian Tire Corporation](https://corp.canadiantire.ca)** | **[Business Analyst Student (12 Months) - Winter 2027](https://jobright.ai/jobs/info/6b11e1f2cb4e76ecee63bd9f?utm_campaign=Business%20Analyst&utm_source=1103)** | Mississauga, ON, Canada | On Site | Dec 03 |
 | **[SpaceX](https://www.spacex.com)** | **[Business Operations Analyst (Human Data)](https://jobright.ai/jobs/info/6b120f3516fb26a9adf2f2b8?utm_campaign=Business%20Analyst&utm_source=1103)** | Palo Alto, CA, United States | On Site | Dec 03 |
 | **[ServiceMaster Restoration Services (SRS) - West Coast](http://www.svmcleaning-restoration.com)** | **[Business Operations Specialist I](https://jobright.ai/jobs/info/6b120e90cb4e76ecee63dd36?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 03 |
 | **[Peraton](https://www.peraton.com/)** | **[Business Systems Analyst](https://jobright.ai/jobs/info/6b11c518ffcc4a68edc52411?utm_campaign=Business%20Analyst&utm_source=1103)** | Texas, United States | Remote | Dec 03 |
@@ -83,7 +84,7 @@ For a complete list, click the following sortable link below:
 | **[Wipro](https://www.wipro.com/)** | **[BUSINESS ANALYST L3](https://jobright.ai/jobs/info/6b11b71fa7230599b17dba70?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 02 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Business Manager](https://jobright.ai/jobs/info/6b09c5e60dcf7f64923b52ca?utm_campaign=Business%20Analyst&utm_source=1103)** | Vancouver, BC, Canada | Remote | Dec 02 |
 | **[Clark Construction Group](https://www.clarkconstruction.com)** | **[Summer Associate - Business Analyst](https://jobright.ai/jobs/info/6b11c710ffcc4a68edc524e0?utm_campaign=Business%20Analyst&utm_source=1103)** | Alexandria, VA, United States | On Site | Dec 02 |
-| **[Canadian Tire Corporation](https://corp.canadiantire.ca)** | **[Business Analyst Student (12 Months) - Winter 2027](https://jobright.ai/jobs/info/6b11e1f2cb4e76ecee63bd9f?utm_campaign=Business%20Analyst&utm_source=1103)** | Mississauga, ON, Canada | On Site | Dec 02 |
+| **[Regions Bank](http://www.regions.com)** | **[Business Transformation Analyst](https://jobright.ai/jobs/info/6b12175516fb26a9adf2f630?utm_campaign=Business%20Analyst&utm_source=1103)** | Hoover, AL, United States | On Site | Dec 02 |
 | **[BMO](http://www.bmo.com)** | **[Business and Process Analyst (New or Recent Graduate Opportunity) Immediate Start Date](https://jobright.ai/jobs/info/6b11eb7e16fb26a9adf2da37?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | On Site | Dec 02 |
 | **[Anduril Industries](https://www.anduril.com)** | **[2027 Early Career Business Operations Analyst](https://jobright.ai/jobs/info/6ad92e91e4b94611ab853f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Costa Mesa, CA, United States | On Site | Dec 02 |
 | **[The MIL Corporation](https://www.milcorp.com/)** | **[Business Analysis, Junior Analyst](https://jobright.ai/jobs/info/6b1067dd2359c0f0a54eb7e1?utm_campaign=Business%20Analyst&utm_source=1103)** | Charleston, SC, United States | On Site | Dec 02 |
