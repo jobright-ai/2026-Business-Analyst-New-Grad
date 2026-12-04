@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[PNC](http://www.pnc.com)** | **[Business Analyst--Workforce Strategies](https://jobright.ai/jobs/info/6b1067b60e58d1ef57a42802?utm_campaign=Business%20Analyst&utm_source=1103)** | Pittsburgh, PA, United States | On Site | Dec 03 |
 | **[Peraton](https://www.peraton.com/)** | **[Business Systems Analyst](https://jobright.ai/jobs/info/6b11c518ffcc4a68edc52411?utm_campaign=Business%20Analyst&utm_source=1103)** | Texas, United States | Remote | Dec 03 |
 | **[Worldgate, llc](https://worldgatellc.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b11bb38a7230599b17dbd52?utm_campaign=Business%20Analyst&utm_source=1103)** | Philadelphia, PA, United States | On Site | Dec 03 |
 | **[Activate Consulting](http://www.activate.com)** | **[2027 Business Analyst](https://jobright.ai/jobs/info/6a6b5cc6ca1f9338465f9df1?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | On Site | Dec 03 |
@@ -73,7 +74,6 @@ For a complete list, click the following sortable link below:
 | **[Deloitte](https://www2.deloitte.com)** | **[Business Analyst, Functional Transformation](https://jobright.ai/jobs/info/6b0f1e9d9494bbeafd9b0a28?utm_campaign=Business%20Analyst&utm_source=1103)** | Morristown, NJ, United States | On Site | Dec 03 |
 | ↳ | **[Business Analyst, Functional Transformation](https://jobright.ai/jobs/info/6b113c53a82eed946e87799a?utm_campaign=Business%20Analyst&utm_source=1103)** | Princeton, NJ, United States | Hybrid | Dec 03 |
 | **[Linamar Corporation](http://www.linamar.com/)** | **[Business Analyst, Junior](https://jobright.ai/jobs/info/6af354b110c7aed778619686?utm_campaign=Business%20Analyst&utm_source=1103)** | Guelph, ON, Canada | On Site | Dec 02 |
-| **[PNC](http://www.pnc.com)** | **[Business Analyst--Workforce Strategies](https://jobright.ai/jobs/info/6b1067b60e58d1ef57a42802?utm_campaign=Business%20Analyst&utm_source=1103)** | Pittsburgh, PA, United States | On Site | Dec 02 |
 | **[Wipro](https://www.wipro.com/)** | **[BUSINESS ANALYST L3](https://jobright.ai/jobs/info/6b11b71fa7230599b17dba70?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 02 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Business Manager](https://jobright.ai/jobs/info/6b09c5e60dcf7f64923b52ca?utm_campaign=Business%20Analyst&utm_source=1103)** | Vancouver, BC, Canada | Remote | Dec 02 |
 | **[ICF](https://www.icf.com)** | **[Jr Technical Business Analyst](https://jobright.ai/jobs/info/6b11d4c216fb26a9adf2ca7e?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 02 |
