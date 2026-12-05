@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Canadian Tire Corporation](https://corp.canadiantire.ca)** | **[Category Business Analyst ( Evergreen)](https://jobright.ai/jobs/info/6a5520c22084cd792b4765e1?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | On Site | Dec 05 |
 | **[California Department of State Hospitals](https://www.dsh.ca.gov/)** | **[ANALYST I](https://jobright.ai/jobs/info/6b139bf5de6c72603b512c2f?utm_campaign=Business%20Analyst&utm_source=1103)** | Napa, CA, United States | On Site | Dec 04 |
 | **[California Correctional Health Care Services](https://cchcs.ca.gov)** | **[Analyst I](https://jobright.ai/jobs/info/6b135ec819a2251d9057d100?utm_campaign=Business%20Analyst&utm_source=1103)** | Napa County, United States | On Site | Dec 04 |
 | **[Naval Nuclear Laboratory (FMP)](https://navalnuclearlab.energy.gov/)** | **[Business Professional, Associate (Entry Level)](https://jobright.ai/jobs/info/6b1355548871bada0e281ef2?utm_campaign=Business%20Analyst&utm_source=1103)** | West Mifflin, PA, United States | On Site | Dec 04 |
