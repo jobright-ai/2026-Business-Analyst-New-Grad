@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Kestrel Yard](https://www.linkedin.com/company/90858281)** | **[Associate Business Analyst](https://jobright.ai/jobs/info/6b156ce9762b44279960e7b2?utm_campaign=Business%20Analyst&utm_source=1103)** | Austin, TX, United States | On Site | Dec 06 |
 | **[Beyond Finance](http://www.beyondfinance.com)** | **[Business Analytics Associate](https://jobright.ai/jobs/info/66f650a3e7ada2344590be71?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL | On Site | Dec 06 |
 | **[Naval Nuclear Laboratory (FMP)](https://navalnuclearlab.energy.gov/)** | **[Business Professional, Associate (Entry Level)](https://jobright.ai/jobs/info/6b155052741fcdbeaa472c33?utm_campaign=Business%20Analyst&utm_source=1103)** | West Mifflin, PA, United States | On Site | Dec 05 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Business Technical Analyst](https://jobright.ai/jobs/info/6b144a33de6c72603b514be5?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | Hybrid | Dec 05 |
