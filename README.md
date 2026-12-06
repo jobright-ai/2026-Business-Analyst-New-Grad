@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Kestrel Yard](https://www.linkedin.com/company/90858281)** | **[Business Associate](https://jobright.ai/jobs/info/6b159aabb9ba3f5e95301175?utm_campaign=Business%20Analyst&utm_source=1103)** | Austin, TX, United States | On Site | Dec 06 |
+| **[Axcelis Technologies](http://www.axcelis.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b13618519a2251d9057d24d?utm_campaign=Business%20Analyst&utm_source=1103)** | Beverly, MA, United States | On Site | Dec 06 |
 | **[CGI](https://www.cgi.com)** | **[Business Analyst – Entry Level](https://jobright.ai/jobs/info/6b158e73741fcdbeaa473189?utm_campaign=Business%20Analyst&utm_source=1103)** | Lafayette, LA, United States | On Site | Dec 06 |
 | **[DSV - Global Transport and Logistics](http://www.dsv.com)** | **[Business Analyst, Inventory](https://jobright.ai/jobs/info/6b0a991262c6023db302464e?utm_campaign=Business%20Analyst&utm_source=1103)** | Ridgeville, Indiana, United States | On Site | Dec 06 |
 | ↳ | **[Business Analyst, Inventory Job Details / DSV](https://jobright.ai/jobs/info/6b00ef72f6ef85c61a50dcd5?utm_campaign=Business%20Analyst&utm_source=1103)** | Summerville, SC, United States | On Site | Dec 06 |
@@ -77,13 +77,12 @@ For a complete list, click the following sortable link below:
 | **[Car Finance 247](https://www.carfinance247.co.uk/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b12ec21593d8542eff52334?utm_campaign=Business%20Analyst&utm_source=1103)** | Manchester, England, United Kingdom | On Site | Dec 04 |
 | **[ECS](https://www.ecstech.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520be?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 04 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520bc?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 04 |
-| **[Public Consulting Group](http://www.publicconsultinggroup.com/)** | **[Apprentice Business Analyst](https://jobright.ai/jobs/info/6ae39d03c3139b475b5aeb77?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Hybrid | Dec 04 |
-| ↳ | **[Apprentice Business Analyst](https://jobright.ai/jobs/info/6ad90a14b0725dc268dd9206?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 04 |
+| **[Public Consulting Group](http://www.publicconsultinggroup.com/)** | **[Apprentice Business Analyst](https://jobright.ai/jobs/info/6ad90a14b0725dc268dd9206?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 04 |
+| ↳ | **[Apprentice Business Analyst](https://jobright.ai/jobs/info/6ae39d03c3139b475b5aeb77?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Hybrid | Dec 04 |
 | **[Activate Consulting](http://www.activate.com)** | **[2027 Business Analyst](https://jobright.ai/jobs/info/6a6b5cc6ca1f9338465f9df1?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | On Site | Dec 04 |
 | **[Anduril Industries](https://www.anduril.com)** | **[2027 Early Career Business Operations Analyst](https://jobright.ai/jobs/info/6ad92e91e4b94611ab853f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Costa Mesa, CA, United States | On Site | Dec 04 |
 | **[Smithfield Foods](http://smithfieldfoods.com)** | **[Career Foundation Program (CFP) - Business](https://jobright.ai/jobs/info/6abd06b14ac55253f5d5add5?utm_campaign=Business%20Analyst&utm_source=1103)** | Smithfield, VA, United States | On Site | Dec 04 |
 | **[Omnicom](https://www.omc.com)** | **[Business Manager](https://jobright.ai/jobs/info/6ad9d95954bbabbab0710f2b?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | Hybrid | Dec 04 |
-| **[Axcelis Technologies](http://www.axcelis.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b13618519a2251d9057d24d?utm_campaign=Business%20Analyst&utm_source=1103)** | Beverly, MA, United States | On Site | Dec 03 |
 | **[Medline](http://www.medline.com/home.jsp)** | **[Associate Business Operations Analyst - Namic](https://jobright.ai/jobs/info/6b1232c6d9699dd7c0d9276c?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | Hybrid | Dec 03 |
 | **[SpaceX](https://www.spacex.com)** | **[Business Operations Analyst (Human Data)](https://jobright.ai/jobs/info/6b120f3516fb26a9adf2f2b8?utm_campaign=Business%20Analyst&utm_source=1103)** | Palo Alto, CA, United States | On Site | Dec 03 |
 | **[Canadian Tire Corporation](https://corp.canadiantire.ca)** | **[Business Analyst Student (12 Months) - Winter 2027](https://jobright.ai/jobs/info/6b11e1f2cb4e76ecee63bd9f?utm_campaign=Business%20Analyst&utm_source=1103)** | Mississauga, ON, Canada | On Site | Dec 03 |
