@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Nexiora Holdings](nexioraholdings.com)** | **[Associate Business Analyst](https://jobright.ai/jobs/info/6b152d56a46132e54641a259?utm_campaign=Business%20Analyst&utm_source=1103)** | Dallas, TX, United States | Remote | Dec 06 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Business Technical Analyst](https://jobright.ai/jobs/info/6b144a33de6c72603b514be5?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | Hybrid | Dec 05 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Associate Business Manager](https://jobright.ai/jobs/info/6acfd28a2cc4e9d17e90aa7e?utm_campaign=Business%20Analyst&utm_source=1103)** | Charlotte, NC, United States | Hybrid | Dec 05 |
 | **[Further](https://www.gofurther.com/)** | **[Graduate Program: Entry Level Analyst 2027](https://jobright.ai/jobs/info/6b007e07d1fe3bc162e3c20d?utm_campaign=Business%20Analyst&utm_source=1103)** | Cleveland, OH, United States | Hybrid | Dec 05 |
@@ -69,10 +70,10 @@ For a complete list, click the following sortable link below:
 | **[Linamar Corporation](http://www.linamar.com/)** | **[Business Analyst, Junior](https://jobright.ai/jobs/info/6af354b110c7aed778619686?utm_campaign=Business%20Analyst&utm_source=1103)** | Guelph, ON, Canada | On Site | Dec 04 |
 | **[Christie's](http://www.christies.com/)** | **[Business Analyst - Gooding Christie's (1year Fixed Term Contract)](https://jobright.ai/jobs/info/6b12f0ba593d8542eff526da?utm_campaign=Business%20Analyst&utm_source=1103)** | Santa Monica, CA, United States | On Site | Dec 04 |
 | **[Car Finance 247](https://www.carfinance247.co.uk/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b12ec21593d8542eff52334?utm_campaign=Business%20Analyst&utm_source=1103)** | Manchester, England, United Kingdom | On Site | Dec 04 |
-| **[ECS](https://www.ecstech.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520bc?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 04 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520be?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 04 |
-| **[Public Consulting Group](http://www.publicconsultinggroup.com/)** | **[Apprentice Business Analyst](https://jobright.ai/jobs/info/6ad90a14b0725dc268dd9206?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 04 |
-| ↳ | **[Apprentice Business Analyst](https://jobright.ai/jobs/info/6ae39d03c3139b475b5aeb77?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Hybrid | Dec 04 |
+| **[ECS](https://www.ecstech.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520be?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 04 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520bc?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 04 |
+| **[Public Consulting Group](http://www.publicconsultinggroup.com/)** | **[Apprentice Business Analyst](https://jobright.ai/jobs/info/6ae39d03c3139b475b5aeb77?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Hybrid | Dec 04 |
+| ↳ | **[Apprentice Business Analyst](https://jobright.ai/jobs/info/6ad90a14b0725dc268dd9206?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 04 |
 | **[Activate Consulting](http://www.activate.com)** | **[2027 Business Analyst](https://jobright.ai/jobs/info/6a6b5cc6ca1f9338465f9df1?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | On Site | Dec 04 |
 | **[Anduril Industries](https://www.anduril.com)** | **[2027 Early Career Business Operations Analyst](https://jobright.ai/jobs/info/6ad92e91e4b94611ab853f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Costa Mesa, CA, United States | On Site | Dec 04 |
 | **[Smithfield Foods](http://smithfieldfoods.com)** | **[Career Foundation Program (CFP) - Business](https://jobright.ai/jobs/info/6abd06b14ac55253f5d5add5?utm_campaign=Business%20Analyst&utm_source=1103)** | Smithfield, VA, United States | On Site | Dec 04 |
@@ -136,5 +137,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Business Systems Analyst 1/Trainee 1/2 (Executive - Innovation)](https://jobright.ai/jobs/info/6b0d1162a9b4e3977418d78b?utm_campaign=Business%20Analyst&utm_source=1103)** | Albany, NY, United States | On Site | Nov 29 |
 | ↳ | **[Business Systems Analyst 1/Trainee 1/2 (Executive)](https://jobright.ai/jobs/info/6b0d113973801517ffcc3bf9?utm_campaign=Business%20Analyst&utm_source=1103)** | Albany, NY, United States | On Site | Nov 29 |
 | ↳ | **[Business Systems Analyst 1/Trainee 1/2 (Executive - Innovation)](https://jobright.ai/jobs/info/6b0d1138a9b4e3977418d77e?utm_campaign=Business%20Analyst&utm_source=1103)** | White Plains, NY, United States | On Site | Nov 29 |
-| **[The Depository Trust & Clearing Corporation (DTCC)](http://www.dtcc.com/)** | **[Business Systems Analysis Analyst](https://jobright.ai/jobs/info/6a889658680f314a29d3cc3b?utm_campaign=Business%20Analyst&utm_source=1103)** | Coppell, TX, United States | Hybrid | Nov 29 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
