@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Nexiora Holdings](nexioraholdings.com)** | **[Associate Business Analyst](https://jobright.ai/jobs/info/6b152d56a46132e54641a259?utm_campaign=Business%20Analyst&utm_source=1103)** | Dallas, TX, United States | Remote | Dec 06 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Business Technical Analyst](https://jobright.ai/jobs/info/6b144a33de6c72603b514be5?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | Hybrid | Dec 05 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Associate Business Manager](https://jobright.ai/jobs/info/6acfd28a2cc4e9d17e90aa7e?utm_campaign=Business%20Analyst&utm_source=1103)** | Charlotte, NC, United States | Hybrid | Dec 05 |
 | **[Further](https://www.gofurther.com/)** | **[Graduate Program: Entry Level Analyst 2027](https://jobright.ai/jobs/info/6b007e07d1fe3bc162e3c20d?utm_campaign=Business%20Analyst&utm_source=1103)** | Cleveland, OH, United States | Hybrid | Dec 05 |
