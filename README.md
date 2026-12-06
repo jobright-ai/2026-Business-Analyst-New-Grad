@@ -57,7 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[DrewFeig](https://www.linkedin.com/company/108576909)** | **[Associate Business Analyst](https://jobright.ai/jobs/info/6b157de8a46132e54641a73c?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | On Site | Dec 06 |
+| **[CGI](https://www.cgi.com)** | **[Business Analyst – Entry Level](https://jobright.ai/jobs/info/6b158e73741fcdbeaa473189?utm_campaign=Business%20Analyst&utm_source=1103)** | Lafayette, LA, United States | On Site | Dec 06 |
+| **[DSV - Global Transport and Logistics](http://www.dsv.com)** | **[Business Analyst, Inventory](https://jobright.ai/jobs/info/6b0a991262c6023db302464e?utm_campaign=Business%20Analyst&utm_source=1103)** | Ridgeville, Indiana, United States | On Site | Dec 06 |
+| ↳ | **[Business Analyst, Inventory Job Details / DSV](https://jobright.ai/jobs/info/6b00ef72f6ef85c61a50dcd5?utm_campaign=Business%20Analyst&utm_source=1103)** | Summerville, SC, United States | On Site | Dec 06 |
 | **[Beyond Finance](http://www.beyondfinance.com)** | **[Business Analytics Associate](https://jobright.ai/jobs/info/66f650a3e7ada2344590be71?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL | On Site | Dec 06 |
 | **[Naval Nuclear Laboratory (FMP)](https://navalnuclearlab.energy.gov/)** | **[Business Professional, Associate (Entry Level)](https://jobright.ai/jobs/info/6b155052741fcdbeaa472c33?utm_campaign=Business%20Analyst&utm_source=1103)** | West Mifflin, PA, United States | On Site | Dec 05 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Business Technical Analyst](https://jobright.ai/jobs/info/6b144a33de6c72603b514be5?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | Hybrid | Dec 05 |
@@ -72,8 +74,8 @@ For a complete list, click the following sortable link below:
 | **[Linamar Corporation](http://www.linamar.com/)** | **[Business Analyst, Junior](https://jobright.ai/jobs/info/6af354b110c7aed778619686?utm_campaign=Business%20Analyst&utm_source=1103)** | Guelph, ON, Canada | On Site | Dec 04 |
 | **[Christie's](http://www.christies.com/)** | **[Business Analyst - Gooding Christie's (1year Fixed Term Contract)](https://jobright.ai/jobs/info/6b12f0ba593d8542eff526da?utm_campaign=Business%20Analyst&utm_source=1103)** | Santa Monica, CA, United States | On Site | Dec 04 |
 | **[Car Finance 247](https://www.carfinance247.co.uk/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b12ec21593d8542eff52334?utm_campaign=Business%20Analyst&utm_source=1103)** | Manchester, England, United Kingdom | On Site | Dec 04 |
-| **[ECS](https://www.ecstech.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520be?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 04 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520bc?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 04 |
+| **[ECS](https://www.ecstech.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520bc?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 04 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520be?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 04 |
 | **[Public Consulting Group](http://www.publicconsultinggroup.com/)** | **[Apprentice Business Analyst](https://jobright.ai/jobs/info/6ae39d03c3139b475b5aeb77?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Hybrid | Dec 04 |
 | ↳ | **[Apprentice Business Analyst](https://jobright.ai/jobs/info/6ad90a14b0725dc268dd9206?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 04 |
 | **[Activate Consulting](http://www.activate.com)** | **[2027 Business Analyst](https://jobright.ai/jobs/info/6a6b5cc6ca1f9338465f9df1?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | On Site | Dec 04 |
