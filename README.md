@@ -57,8 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 07 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 07 |
+| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 07 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 07 |
 | **[Louisiana Economic Development](https://www.opportunitylouisiana.com/)** | **[Business Analyst – Entry Level](https://jobright.ai/jobs/info/6b15cc5e762b44279960f6eb?utm_campaign=Business%20Analyst&utm_source=1103)** | Lafayette, LA, United States | On Site | Dec 06 |
 | **[ISN](http://isncorp.com)** | **[Business Analyst (Entry Level)](https://jobright.ai/jobs/info/6b161aa66bbb371406ba7ad1?utm_campaign=Business%20Analyst&utm_source=1103)** | Bethesda, MD, United States | On Site | Dec 06 |
 | **[CGI](https://www.cgi.com)** | **[Business Analyst – Entry Level](https://jobright.ai/jobs/info/6b158e73741fcdbeaa473189?utm_campaign=Business%20Analyst&utm_source=1103)** | Lafayette, LA, United States | On Site | Dec 06 |
@@ -136,5 +136,4 @@ For a complete list, click the following sortable link below:
 | **[National Grid](https://www.nationalgrid.com)** | **[Graduate Business Analyst, Customer & Network Development, Warwick](https://jobright.ai/jobs/info/6af2774e62fb9f5fcd897c42?utm_campaign=Business%20Analyst&utm_source=1103)** | Warwick, England, United Kingdom | Hybrid | Dec 01 |
 | **[PwC Canada](https://www.pwc.com/ca/en/)** | **[Salesforce Business Analyst, Associate (Bilingual FR/EN)](https://jobright.ai/jobs/info/6b0e1b90f91499900ee5c52d?utm_campaign=Business%20Analyst&utm_source=1103)** | Montreal, QC, Canada | Hybrid | Nov 30 |
 | **[Transport for London](http://tfl.gov.uk)** | **[Business Analysis B&D Level 4 Apprenticeship Job Details / TfL, GLA or OPDC](https://jobright.ai/jobs/info/6b10bb6854b2ba99e32cc7a6?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Nov 30 |
-| **[Peraton](https://www.peraton.com/)** | **[Business Process Specialist](https://jobright.ai/jobs/info/6b0d9801f91499900ee57671?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC, United States | On Site | Nov 30 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
