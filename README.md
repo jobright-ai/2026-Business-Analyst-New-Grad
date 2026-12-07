@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 07 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 07 |
 | **[Louisiana Economic Development](https://www.opportunitylouisiana.com/)** | **[Business Analyst – Entry Level](https://jobright.ai/jobs/info/6b15cc5e762b44279960f6eb?utm_campaign=Business%20Analyst&utm_source=1103)** | Lafayette, LA, United States | On Site | Dec 06 |
 | **[ISN](http://isncorp.com)** | **[Business Analyst (Entry Level)](https://jobright.ai/jobs/info/6b161aa66bbb371406ba7ad1?utm_campaign=Business%20Analyst&utm_source=1103)** | Bethesda, MD, United States | On Site | Dec 06 |
 | **[CGI](https://www.cgi.com)** | **[Business Analyst – Entry Level](https://jobright.ai/jobs/info/6b158e73741fcdbeaa473189?utm_campaign=Business%20Analyst&utm_source=1103)** | Lafayette, LA, United States | On Site | Dec 06 |
@@ -78,8 +80,8 @@ For a complete list, click the following sortable link below:
 | **[Car Finance 247](https://www.carfinance247.co.uk/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b12ec21593d8542eff52334?utm_campaign=Business%20Analyst&utm_source=1103)** | Manchester, England, United Kingdom | On Site | Dec 04 |
 | **[ECS](https://www.ecstech.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520be?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 04 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520bc?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 04 |
-| **[Public Consulting Group](http://www.publicconsultinggroup.com/)** | **[Apprentice Business Analyst](https://jobright.ai/jobs/info/6ae39d03c3139b475b5aeb77?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Hybrid | Dec 04 |
-| ↳ | **[Apprentice Business Analyst](https://jobright.ai/jobs/info/6ad90a14b0725dc268dd9206?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 04 |
+| **[Public Consulting Group](http://www.publicconsultinggroup.com/)** | **[Apprentice Business Analyst](https://jobright.ai/jobs/info/6ad90a14b0725dc268dd9206?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 04 |
+| ↳ | **[Apprentice Business Analyst](https://jobright.ai/jobs/info/6ae39d03c3139b475b5aeb77?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Hybrid | Dec 04 |
 | **[Activate Consulting](http://www.activate.com)** | **[2027 Business Analyst](https://jobright.ai/jobs/info/6a6b5cc6ca1f9338465f9df1?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | On Site | Dec 04 |
 | **[Anduril Industries](https://www.anduril.com)** | **[2027 Early Career Business Operations Analyst](https://jobright.ai/jobs/info/6ad92e91e4b94611ab853f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Costa Mesa, CA, United States | On Site | Dec 04 |
 | **[Smithfield Foods](http://smithfieldfoods.com)** | **[Career Foundation Program (CFP) - Business](https://jobright.ai/jobs/info/6abd06b14ac55253f5d5add5?utm_campaign=Business%20Analyst&utm_source=1103)** | Smithfield, VA, United States | On Site | Dec 04 |
@@ -135,6 +137,4 @@ For a complete list, click the following sortable link below:
 | **[PwC Canada](https://www.pwc.com/ca/en/)** | **[Salesforce Business Analyst, Associate (Bilingual FR/EN)](https://jobright.ai/jobs/info/6b0e1b90f91499900ee5c52d?utm_campaign=Business%20Analyst&utm_source=1103)** | Montreal, QC, Canada | Hybrid | Nov 30 |
 | **[Transport for London](http://tfl.gov.uk)** | **[Business Analysis B&D Level 4 Apprenticeship Job Details / TfL, GLA or OPDC](https://jobright.ai/jobs/info/6b10bb6854b2ba99e32cc7a6?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Nov 30 |
 | **[Peraton](https://www.peraton.com/)** | **[Business Process Specialist](https://jobright.ai/jobs/info/6b0d9801f91499900ee57671?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC, United States | On Site | Nov 30 |
-| **[Advanced Electric Systems](https://advancedelectricsystems.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6afb2d697f9ead6668e9f0ba?utm_campaign=Business%20Analyst&utm_source=1103)** | Lone Tree, CO, United States | On Site | Nov 30 |
-| **[Quanta Services, Inc.](http://www.quantaservices.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6afb2ada04af1c9f075c492b?utm_campaign=Business%20Analyst&utm_source=1103)** | Lone Tree, CO, United States | On Site | Nov 30 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
