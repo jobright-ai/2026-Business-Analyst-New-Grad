@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Clear Voice](https://clearvoice.org.uk)** | **[Junior Business Analyst](https://jobright.ai/jobs/info/6b182446b018f2dbc216b070?utm_campaign=Business%20Analyst&utm_source=1103)** | United Kingdom | Remote | Dec 08 |
 | **[Omnicom](https://www.omc.com)** | **[Business Manager](https://jobright.ai/jobs/info/6afb9707b2e06df257975dfb?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | Hybrid | Dec 08 |
 | **[Sierra Nevada Corporation](https://www.sncorp.com)** | **[Business Systems Analyst I](https://jobright.ai/jobs/info/6b17d915f28a70c909493ef9?utm_campaign=Business%20Analyst&utm_source=1103)** | Lone Tree, CO, United States | Hybrid | Dec 08 |
 | **[National Grid](https://www.nationalgrid.com)** | **[Graduate Business Analyst, Customer & Network Development, Warwick Job Details / natgridProd](https://jobright.ai/jobs/info/6afda183cc8c7a4631ddf028?utm_campaign=Business%20Analyst&utm_source=1103)** | Warwick, England, United Kingdom | Hybrid | Dec 08 |
@@ -66,6 +67,7 @@ For a complete list, click the following sortable link below:
 | **[University of Iowa](https://clas.uiowa.edu/deos/mailing/february-19-2020/iowa-innovation-challenge)** | **[Business Analyst or Senior Business Analyst](https://jobright.ai/jobs/info/6b175bad37079c74d5586a2d?utm_campaign=Business%20Analyst&utm_source=1103)** | Iowa City, IA, United States | Remote | Dec 07 |
 | **[Old National Bank](http://www.oldnational.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b04c23058147eafa2995f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Lake Elmo, MN, United States | On Site | Dec 07 |
 | **[CIBC](https://www.cibc.com)** | **[Business Assistant, Client Experience](https://jobright.ai/jobs/info/6b172ca3bacfefb9f725d1f3?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | On Site | Dec 07 |
+| **[Anglian Water Services](http://www.anglianwater.co.uk)** | **[SAP Business Analyst](https://jobright.ai/jobs/info/6b1820b0d3076a5cf9a9fa17?utm_campaign=Business%20Analyst&utm_source=1103)** | Huntingdon, England, United Kingdom | Hybrid | Dec 07 |
 | **[Salesforce](https://www.salesforce.com)** | **[Business Process Associate Analyst](https://jobright.ai/jobs/info/6b16fe21846376c5e53c7224?utm_campaign=Business%20Analyst&utm_source=1103)** | Indianapolis, IN, United States | On Site | Dec 07 |
 | **[University of Iowa Research](https://research.uiowa.edu)** | **[Business Analyst or Senior Business Analyst](https://jobright.ai/jobs/info/6b1730740e5f00f17d06c1d6?utm_campaign=Business%20Analyst&utm_source=1103)** | Iowa City, IA, United States | Remote | Dec 07 |
 | **[Guardian Recovery](https://www.guardianrecovery.com)** | **[BUSINESS ANALYST](https://jobright.ai/jobs/info/6b171a8e846376c5e53c857a?utm_campaign=Business%20Analyst&utm_source=1103)** | Delray Beach, FL, United States | On Site | Dec 07 |
@@ -135,5 +137,4 @@ For a complete list, click the following sortable link below:
 | **[HM Prison and Probation Service](http://www.gov.uk/hmpps)** | **[Business Administrator - HMP Hull (Ref: 24811)](https://jobright.ai/jobs/info/6b10046d0e58d1ef57a3ecd3?utm_campaign=Business%20Analyst&utm_source=1103)** | Kingston upon Hull, England, United Kingdom | On Site | Dec 02 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Business Analyst, Functional Transformation](https://jobright.ai/jobs/info/6b10295f2359c0f0a54e87d9?utm_campaign=Business%20Analyst&utm_source=1103)** | Philadelphia, PA, United States | Hybrid | Dec 02 |
 | **[EY](http://www.ey.com)** | **[SDC Business Systems Analyst, Banking Platforms-- Dallas or Alpharetta Job Details / EY](https://jobright.ai/jobs/info/6b0fdd9d6aaa284d4e1fddb3?utm_campaign=Business%20Analyst&utm_source=1103)** | Alpharetta, GA, United States | On Site | Dec 01 |
-| **[JRF Ortho](https://jrfortho.org)** | **[Business Coordinator](https://jobright.ai/jobs/info/6b0f62881878ab7c82035573?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
