@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Omnicom](https://www.omc.com)** | **[Business Manager](https://jobright.ai/jobs/info/6afb9707b2e06df257975dfb?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | Hybrid | Dec 08 |
+| **[Sierra Nevada Corporation](https://www.sncorp.com)** | **[Business Systems Analyst I](https://jobright.ai/jobs/info/6b17d915f28a70c909493ef9?utm_campaign=Business%20Analyst&utm_source=1103)** | Lone Tree, CO, United States | Hybrid | Dec 08 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Business Manager](https://jobright.ai/jobs/info/6b09c5e60dcf7f64923b52ca?utm_campaign=Business%20Analyst&utm_source=1103)** | Vancouver, BC, Canada | Remote | Dec 07 |
 | **[ECS](https://www.ecstech.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520bc?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 07 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520be?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 07 |
@@ -137,5 +139,4 @@ For a complete list, click the following sortable link below:
 | **[California Correctional Health Care Services](https://cchcs.ca.gov)** | **[Business Services Analyst](https://jobright.ai/jobs/info/6b0f4ddb3537ca63765f66c7?utm_campaign=Business%20Analyst&utm_source=1103)** | Sacramento County, CA, United States | Hybrid | Dec 01 |
 | **[VNS Health](https://www.vnshealth.org)** | **[Business Analyst, Claims / Hybrid – 3 Days Onsite](https://jobright.ai/jobs/info/6b0ed8eeb92357529f91e551?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 01 |
 | **[Campus4Tech](https://campus4tech.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b0f2ec9adb1c9c7ace6aad3?utm_campaign=Business%20Analyst&utm_source=1103)** | Canada | Remote | Dec 01 |
-| **[Zenith Insurance Company (United States)](https://www.thezenith.com/)** | **[IT Business Systems Analyst](https://jobright.ai/jobs/info/6b04ccb458147eafa29965d8?utm_campaign=Business%20Analyst&utm_source=1103)** | Woodland Hills, CA, United States | Hybrid | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
