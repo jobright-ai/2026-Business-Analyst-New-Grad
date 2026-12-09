@@ -57,12 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Hatch](https://www.hatch.com)** | **[Transit Business Analyst Job Details / Hatch](https://jobright.ai/jobs/info/6ab27c298254c44790e55652?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, CO, United States | On Site | Dec 09 |
-| ↳ | **[Transit Business Analyst](https://jobright.ai/jobs/info/6af82bd04ddfc50167b961b4?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, CO, United States | On Site | Dec 09 |
+| **[Hatch](https://www.hatch.com)** | **[Transit Business Analyst](https://jobright.ai/jobs/info/6af82bd04ddfc50167b961b4?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, CO, United States | On Site | Dec 09 |
+| ↳ | **[Transit Business Analyst Job Details / Hatch](https://jobright.ai/jobs/info/6ab27c298254c44790e55652?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, CO, United States | On Site | Dec 09 |
 | **[Green Thumb Industries (GTI)](https://www.gtigrows.com/)** | **[Business Analyst, Master Data Management](https://jobright.ai/jobs/info/6afcd27b94232f5ac42d22c8?utm_campaign=Business%20Analyst&utm_source=1103)** | Rolling Meadows, IL, United States | Hybrid | Dec 09 |
 | **[Skidmore, Owings & Merrill (SOM)](http://www.som.com/)** | **[Junior Business Analyst](https://jobright.ai/jobs/info/6b1867ee125a56f8b6ca2dd9?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 08 |
 | **[Accenture Federal Services](https://www.afs.com)** | **[ServiceNow Business Analyst](https://jobright.ai/jobs/info/6ac928c1fe8f33a85d5027fb?utm_campaign=Business%20Analyst&utm_source=1103)** | Suitland, MD, United States | Hybrid | Dec 08 |
-| **[Anglian Water Services](http://www.anglianwater.co.uk)** | **[SAP Business Analyst](https://jobright.ai/jobs/info/6b1820b0d3076a5cf9a9fa17?utm_campaign=Business%20Analyst&utm_source=1103)** | Huntingdon, England, United Kingdom | Hybrid | Dec 08 |
+| **[Anglian Water Services](http://www.anglianwater.co.uk)** | **[SAP Business Analyst](https://jobright.ai/jobs/info/6b182667d3076a5cf9a9fda7?utm_campaign=Business%20Analyst&utm_source=1103)** | Huntingdon, England, United Kingdom | Hybrid | Dec 08 |
 | **[CGI](https://www.cgi.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b183229b018f2dbc216b9ee?utm_campaign=Business%20Analyst&utm_source=1103)** | Arlington, VA, United States | On Site | Dec 08 |
 | **[Clear Voice](https://clearvoice.org.uk)** | **[Junior Business Analyst](https://jobright.ai/jobs/info/6b182446b018f2dbc216b070?utm_campaign=Business%20Analyst&utm_source=1103)** | United Kingdom | Remote | Dec 08 |
 | **[Advanced Electric Systems](https://advancedelectricsystems.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6afb2d697f9ead6668e9f0ba?utm_campaign=Business%20Analyst&utm_source=1103)** | Lone Tree, CO, United States | On Site | Dec 08 |
@@ -70,8 +70,8 @@ For a complete list, click the following sortable link below:
 | **[Omnicom](https://www.omc.com)** | **[Business Manager](https://jobright.ai/jobs/info/6afb9707b2e06df257975dfb?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | Hybrid | Dec 08 |
 | **[Sierra Nevada Corporation](https://www.sncorp.com)** | **[Business Systems Analyst I](https://jobright.ai/jobs/info/6b17d915f28a70c909493ef9?utm_campaign=Business%20Analyst&utm_source=1103)** | Lone Tree, CO, United States | Hybrid | Dec 08 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Business Manager](https://jobright.ai/jobs/info/6b09c5e60dcf7f64923b52ca?utm_campaign=Business%20Analyst&utm_source=1103)** | Vancouver, BC, Canada | Remote | Dec 07 |
-| **[ECS](https://www.ecstech.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520be?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 07 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520bc?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 07 |
+| **[ECS](https://www.ecstech.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520bc?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 07 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520be?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 07 |
 | **[University of Iowa](https://clas.uiowa.edu/deos/mailing/february-19-2020/iowa-innovation-challenge)** | **[Business Analyst or Senior Business Analyst](https://jobright.ai/jobs/info/6b175bad37079c74d5586a2d?utm_campaign=Business%20Analyst&utm_source=1103)** | Iowa City, IA, United States | Remote | Dec 07 |
 | **[Old National Bank](http://www.oldnational.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b04c23058147eafa2995f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Lake Elmo, MN, United States | On Site | Dec 07 |
 | **[CIBC](https://www.cibc.com)** | **[Business Assistant, Client Experience](https://jobright.ai/jobs/info/6b172ca3bacfefb9f725d1f3?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | On Site | Dec 07 |
@@ -128,5 +128,4 @@ For a complete list, click the following sortable link below:
 | **[Janus Henderson Investors](https://www.janushenderson.com/henderson)** | **[Associate Business Architect](https://jobright.ai/jobs/info/6af8331642ae65e2c8f3b6a7?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, Colorado, United States | Hybrid | Dec 03 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Business Analyst, Functional Transformation](https://jobright.ai/jobs/info/6b0f1e9d9494bbeafd9b0a28?utm_campaign=Business%20Analyst&utm_source=1103)** | Morristown, NJ, United States | On Site | Dec 03 |
 | ↳ | **[Business Analyst, Functional Transformation](https://jobright.ai/jobs/info/6b113c53a82eed946e87799a?utm_campaign=Business%20Analyst&utm_source=1103)** | Princeton, NJ, United States | Hybrid | Dec 03 |
-| **[Wipro](https://www.wipro.com/)** | **[BUSINESS ANALYST L3](https://jobright.ai/jobs/info/6b11b71fa7230599b17dba70?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 02 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
