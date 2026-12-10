@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b1a6a5dc431073053250026?utm_campaign=Business%20Analyst&utm_source=1103)** | Atlanta, GA, United States | On Site | Dec 10 |
 | **[CR&R Incorporated](http://crrwasteservices.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6aaae4ce8e1bf0f764af71e9?utm_campaign=Business%20Analyst&utm_source=1103)** | Stanton, CA, United States | On Site | Dec 09 |
 | **[CGI](https://www.cgi.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b183229b018f2dbc216b9ee?utm_campaign=Business%20Analyst&utm_source=1103)** | Arlington, VA, United States | On Site | Dec 09 |
 | **[Torentify](https://torentify.com/)** | **[Business Analyst - Remote Opportunity](https://jobright.ai/jobs/info/6b1a319f4d6c2f815f48b23c?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 09 |
@@ -92,8 +93,8 @@ For a complete list, click the following sortable link below:
 | **[Omnicom](https://www.omc.com)** | **[Business Manager](https://jobright.ai/jobs/info/6afb9707b2e06df257975dfb?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | Hybrid | Dec 08 |
 | **[Sierra Nevada Corporation](https://www.sncorp.com)** | **[Business Systems Analyst I](https://jobright.ai/jobs/info/6b17d915f28a70c909493ef9?utm_campaign=Business%20Analyst&utm_source=1103)** | Lone Tree, CO, United States | Hybrid | Dec 08 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Business Manager](https://jobright.ai/jobs/info/6b09c5e60dcf7f64923b52ca?utm_campaign=Business%20Analyst&utm_source=1103)** | Vancouver, BC, Canada | Remote | Dec 07 |
-| **[ECS](https://www.ecstech.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520bc?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 07 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520be?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 07 |
+| **[ECS](https://www.ecstech.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520be?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 07 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b12e7af593d8542eff520bc?utm_campaign=Business%20Analyst&utm_source=1103)** | Fairfax, VA, United States | Hybrid | Dec 07 |
 | **[University of Iowa](https://clas.uiowa.edu/deos/mailing/february-19-2020/iowa-innovation-challenge)** | **[Business Analyst or Senior Business Analyst](https://jobright.ai/jobs/info/6b175bad37079c74d5586a2d?utm_campaign=Business%20Analyst&utm_source=1103)** | Iowa City, IA, United States | Remote | Dec 07 |
 | **[Old National Bank](http://www.oldnational.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b04c23058147eafa2995f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Lake Elmo, MN, United States | On Site | Dec 07 |
 | **[CIBC](https://www.cibc.com)** | **[Business Assistant, Client Experience](https://jobright.ai/jobs/info/6b172ca3bacfefb9f725d1f3?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | On Site | Dec 07 |
@@ -139,7 +140,4 @@ For a complete list, click the following sortable link below:
 | **[Wenco International Mining Systems](http://www.wencomine.com)** | **[Strategic Business Analyst (HCM)](https://jobright.ai/jobs/info/6b11fd5cd9699dd7c0d9118f?utm_campaign=Business%20Analyst&utm_source=1103)** | Richmond, BC, Canada | On Site | Dec 03 |
 | **[Veracyte, Inc.](http://www.veracyte.com)** | **[Business Process Analyst, Healthcare Revenue Cycle Management](https://jobright.ai/jobs/info/6afbdfb140b855eb290c7ea3?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 03 |
 | **[Worldgate, llc](https://worldgatellc.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b11bb38a7230599b17dbd52?utm_campaign=Business%20Analyst&utm_source=1103)** | Philadelphia, PA, United States | On Site | Dec 03 |
-| **[Infosys](http://www.infosys.com)** | **[Clinical LS Business Analyst](https://jobright.ai/jobs/info/6af63fa179862a378dcf2315?utm_campaign=Business%20Analyst&utm_source=1103)** | Hartford, CT, United States | On Site | Dec 03 |
-| **[Wipro](https://www.wipro.com/)** | **[BUSINESS ANALYST L3](https://jobright.ai/jobs/info/6b11b32fffcc4a68edc51a86?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 03 |
-| **[Summit Water Group](https://www.summitwater.ca)** | **[Business Analyst](https://jobright.ai/jobs/info/6b11adbbffcc4a68edc5144f?utm_campaign=Business%20Analyst&utm_source=1103)** | Cambridge, Ontario, Canada | On Site | Dec 03 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
