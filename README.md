@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Lazard](http://www.lazard.com)** | **[Analyst - Technology - Business Services](https://jobright.ai/jobs/info/6a9095217c32860d14cfa344?utm_campaign=Business%20Analyst&utm_source=1103)** | Minneapolis, MN, United States | Hybrid | Dec 13 |
 | **[Further](https://www.gofurther.com/)** | **[Graduate Program: Entry Level Analyst 2027](https://jobright.ai/jobs/info/6b007e07d1fe3bc162e3c20d?utm_campaign=Business%20Analyst&utm_source=1103)** | Cleveland, OH, United States | Hybrid | Dec 12 |
 | **[Ameriprise Financial Services, LLC](https://www.ameriprise.com)** | **[Business Systems Analyst I](https://jobright.ai/jobs/info/6b1cd7734818b9566e31b330?utm_campaign=Business%20Analyst&utm_source=1103)** | Minneapolis, MN, United States | Hybrid | Dec 11 |
 | **[CGI](https://www.cgi.com)** | **[Business Analyst – Entry Level](https://jobright.ai/jobs/info/6b1c5f1ac556152b40921db4?utm_campaign=Business%20Analyst&utm_source=1103)** | Plymouth Meeting, PA, United States | On Site | Dec 11 |
@@ -64,9 +65,9 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Business Analyst – Entry Level](https://jobright.ai/jobs/info/6b1c5ef8f37a0e9d31bf739b?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 11 |
 | **[AWE](http://www.awe.co.uk/)** | **[Business Administrator](https://jobright.ai/jobs/info/6b1c23585ce7b69084d9c578?utm_campaign=Business%20Analyst&utm_source=1103)** | Reading, England, United Kingdom | Hybrid | Dec 11 |
 | **[Ingram Content Group](http://ingramcontent.com)** | **[Business  Systems Analyst (Library Services)](https://jobright.ai/jobs/info/6b1c57cc5ce7b69084d9d619?utm_campaign=Business%20Analyst&utm_source=1103)** | La Vergne, Tennessee, United States | On Site | Dec 11 |
+| ↳ | **[Business  Systems Analyst (Library Services)](https://jobright.ai/jobs/info/6ae3ab26fb2cd420ace52f6a?utm_campaign=Business%20Analyst&utm_source=1103)** | La Vergne, TN, United States | On Site | Dec 11 |
 | ↳ | **[Business  Systems Analyst (Library Services)](https://jobright.ai/jobs/info/6b1c57c78765b02ed79b6d2f?utm_campaign=Business%20Analyst&utm_source=1103)** | La Vergne, Tennessee, United States | On Site | Dec 11 |
 | ↳ | **[Business  Systems Analyst (Library Services)](https://jobright.ai/jobs/info/6ae3aad377c09cb3bd4a7f65?utm_campaign=Business%20Analyst&utm_source=1103)** | La Vergne, Tennessee, United States | On Site | Dec 11 |
-| ↳ | **[Business  Systems Analyst (Library Services)](https://jobright.ai/jobs/info/6ae3ab26fb2cd420ace52f6a?utm_campaign=Business%20Analyst&utm_source=1103)** | La Vergne, TN, United States | On Site | Dec 11 |
 | **[Elevance Health](https://www.elevancehealth.com)** | **[SCA Business Information Analyst I](https://jobright.ai/jobs/info/6b1c7c35ca2a1f46a5944f8a?utm_campaign=Business%20Analyst&utm_source=1103)** | East Syracuse, NY, United States | Remote | Dec 11 |
 | **[Kratos Defense and Security Solutions](http://www.kratosdefense.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b1c84342e69ff207dfbbff3?utm_campaign=Business%20Analyst&utm_source=1103)** | Herndon, VA, United States | Remote | Dec 11 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b1c83dbc556152b409227ca?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 11 |
@@ -136,8 +137,7 @@ For a complete list, click the following sortable link below:
 | **[Guardian Recovery](https://www.guardianrecovery.com)** | **[BUSINESS ANALYST](https://jobright.ai/jobs/info/6b171a8e846376c5e53c857a?utm_campaign=Business%20Analyst&utm_source=1103)** | Delray Beach, FL, United States | On Site | Dec 07 |
 | **[New York State Office of Mental Health](https://omh.ny.gov)** | **[Business Systems Analyst 1, (SG-18), Business Systems Analyst Trainee 2, (SG-16), Business Systems Analyst Trainee 1, (SG-14) (NYHELPS) Item# 01077](https://jobright.ai/jobs/info/6b16df366bbb371406bab065?utm_campaign=Business%20Analyst&utm_source=1103)** | Albany, NY, United States | On Site | Dec 07 |
 | **[University of Iowa](https://uihc.org/)** | **[Business Analyst or Senior Business Analyst](https://jobright.ai/jobs/info/6b17199cbacfefb9f725c5ec?utm_campaign=Business%20Analyst&utm_source=1103)** | Iowa City, IA, United States | Remote | Dec 07 |
-| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 07 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 07 |
+| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 07 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 07 |
 | **[Amey](https://www.ameydefenceservices.co.uk)** | **[Business Graduate Job Details / ameygroupi](https://jobright.ai/jobs/info/6b16ab47a0ce988b34cf609e?utm_campaign=Business%20Analyst&utm_source=1103)** | Liverpool, England, United Kingdom | Hybrid | Dec 06 |
-| **[Louisiana Economic Development](https://www.opportunitylouisiana.com/)** | **[Business Analyst – Entry Level](https://jobright.ai/jobs/info/6b15cc5e762b44279960f6eb?utm_campaign=Business%20Analyst&utm_source=1103)** | Lafayette, LA, United States | On Site | Dec 06 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
