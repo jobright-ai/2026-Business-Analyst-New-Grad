@@ -57,8 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Santa Clara Family Health Plan](https://www.scfhp.com/)** | **[Business Systems Analyst I/II/III](https://jobright.ai/jobs/info/6b208e06e8907145b65b77fe?utm_campaign=Business%20Analyst&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 14 |
 | **[Redaptive](http://redaptive.com)** | **[Business Analytics Associate](https://jobright.ai/jobs/info/6b208eb0a3e8a71b2c7e11db?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, CO, United States | Hybrid | Dec 14 |
+| **[Naval Nuclear Laboratory (FMP)](https://navalnuclearlab.energy.gov/)** | **[Business Professional, Associate (Entry Level)](https://jobright.ai/jobs/info/6b209b06e336e7f922a2dcdd?utm_campaign=Business%20Analyst&utm_source=1103)** | Niskayuna, NY, United States | On Site | Dec 14 |
+| **[Santa Clara Family Health Plan](https://www.scfhp.com/)** | **[Business Systems Analyst I/II/III](https://jobright.ai/jobs/info/6b208e06e8907145b65b77fe?utm_campaign=Business%20Analyst&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 14 |
 | **[Naval Nuclear Laboratory (FMP)](https://navalnuclearlab.energy.gov/)** | **[Business Professional, Associate (Entry Level)](https://jobright.ai/jobs/info/6b2088fbe8907145b65b768e?utm_campaign=Business%20Analyst&utm_source=1103)** | West Mifflin, PA, United States | On Site | Dec 14 |
 | **[Vida Shoes International](http://www.vidagroup.com/)** | **[Business Analyst – BI & Reporting](https://jobright.ai/jobs/info/6b205013b85f755e2216e1cf?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 14 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Business Manager](https://jobright.ai/jobs/info/6b09c5e60dcf7f64923b52ca?utm_campaign=Business%20Analyst&utm_source=1103)** | Vancouver, BC, Canada | Remote | Dec 14 |
@@ -67,6 +68,7 @@ For a complete list, click the following sortable link below:
 | **[Central Michigan University](http://www.cmich.edu/)** | **[BUSINESS PROCESS ANALYST I/II/III/SR](https://jobright.ai/jobs/info/6b1fe648b85f755e2216c431?utm_campaign=Business%20Analyst&utm_source=1103)** | Mount Pleasant, MI, United States | Hybrid | Dec 14 |
 | **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
+| **[Corebridge Financial](https://www.corebridgefinancial.com)** | **[Business Analyst/Assistant - Supporting Asia Market](https://jobright.ai/jobs/info/6b209f6de336e7f922a2dd3d?utm_campaign=Business%20Analyst&utm_source=1103)** | Jersey City, NJ, United States | Hybrid | Dec 13 |
 | **[Boeing](https://www.boeing.com)** | **[Associate Business Process Analyst](https://jobright.ai/jobs/info/6b206d1c999440b862fdc5ba?utm_campaign=Business%20Analyst&utm_source=1103)** | Arlington, VA, United States | On Site | Dec 13 |
 | **[Mutual Trading Co., Inc.](https://lamtc.com/)** | **[ERP Business Process Coordinator](https://jobright.ai/jobs/info/6af4cc6ccbd2ee75d155d1dd?utm_campaign=Business%20Analyst&utm_source=1103)** | El Monte, CA, United States | On Site | Dec 13 |
 | **[Lazard](http://www.lazard.com)** | **[Analyst - Technology - Business Services](https://jobright.ai/jobs/info/6a9095217c32860d14cfa344?utm_campaign=Business%20Analyst&utm_source=1103)** | Minneapolis, MN, United States | Hybrid | Dec 13 |
