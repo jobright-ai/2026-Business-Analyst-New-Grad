@@ -57,12 +57,13 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Torentify](https://torentify.com/)** | **[Business Analyst (Remote)](https://jobright.ai/jobs/info/6b228d88a6f00505d4e6040d?utm_campaign=Business%20Analyst&utm_source=1103)** | Gaithersburg, MD, United States | Remote | Dec 16 |
+| **[QinetiQ](http://www.qinetiq.com)** | **[Business Change Analyst Graduate - GRP 2027 Job Details / QinetiQ](https://jobright.ai/jobs/info/6b228733714c4b0694cec259?utm_campaign=Business%20Analyst&utm_source=1103)** | Farnborough, England, United Kingdom | On Site | Dec 16 |
 | **[Synechron](http://www.synechron.com)** | **[ICT Business Analyst](https://jobright.ai/jobs/info/6b222093229dc368d4afb699?utm_campaign=Business%20Analyst&utm_source=1103)** | Melbourne, Victoria, Australia | On Site | Dec 15 |
 | **[Censeo Consulting Group](https://www.censeoconsulting.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b221c3419685f257d0accc5?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC, United States | Hybrid | Dec 15 |
 | **[Radius Recycling](https://radiusrecycling.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b21e3181622c669628ff4b8?utm_campaign=Business%20Analyst&utm_source=1103)** | Atlanta, GA, United States | Hybrid | Dec 15 |
 | **[General Atomics Aeronautical Systems](https://ga-asi.com)** | **[Business Process Analyst I](https://jobright.ai/jobs/info/6b21e6727f1a1669054d4312?utm_campaign=Business%20Analyst&utm_source=1103)** | Poway, CA, United States | On Site | Dec 15 |
 | **[General Atomics](http://www.ga.com)** | **[Business Process Analyst I](https://jobright.ai/jobs/info/6b21e670232bf49fe2e7687e?utm_campaign=Business%20Analyst&utm_source=1103)** | Poway, CA, United States | On Site | Dec 15 |
-| **[QinetiQ](http://www.qinetiq.com)** | **[Business Change Analyst Graduate - GRP 2027 Job Details / QinetiQ](https://jobright.ai/jobs/info/6b228733714c4b0694cec259?utm_campaign=Business%20Analyst&utm_source=1103)** | Farnborough, England, United Kingdom | On Site | Dec 15 |
 | **[Edgewater Technical Associates, LLC](http://edgewatertech.net)** | **[Business Administrator](https://jobright.ai/jobs/info/6b21c3093e9ec7da8310e0f2?utm_campaign=Business%20Analyst&utm_source=1103)** | Niskayuna, NY, United States | On Site | Dec 15 |
 | **[Astera Labs](https://www.asteralabs.com)** | **[Business Acceleration NCG](https://jobright.ai/jobs/info/6b21af97f16ddea9fb4c1ba8?utm_campaign=Business%20Analyst&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 15 |
 | **[Odoo](http://www.odoo.com)** | **[Business System Analyst (French)](https://jobright.ai/jobs/info/6b2193033e9ec7da8310c0b4?utm_campaign=Business%20Analyst&utm_source=1103)** | Brisbane, California, United States | Hybrid | Dec 15 |
@@ -123,5 +124,4 @@ For a complete list, click the following sortable link below:
 | **[CGI](https://www.cgi.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b183229b018f2dbc216b9ee?utm_campaign=Business%20Analyst&utm_source=1103)** | Arlington, VA, United States | On Site | Dec 09 |
 | **[Louisiana Economic Development](https://www.opportunitylouisiana.com/)** | **[Business Process Analyst (State of Louisiana)](https://jobright.ai/jobs/info/6b1b14618bc4b81ca059ee1f?utm_campaign=Business%20Analyst&utm_source=1103)** | Louisiana, United States | Remote | Dec 09 |
 | **[Arrow Electronics](https://www.arrow.com/)** | **[Business Operations Analyst](https://jobright.ai/jobs/info/6b1a096a35e133e07b9c03eb?utm_campaign=Business%20Analyst&utm_source=1103)** | Alpharetta, GA, United States | On Site | Dec 09 |
-| **[Ontario Energy Board](https://oeb.ca)** | **[Co-op Student, BOOST (Business Operations Optimization and Systems Transformation Job Details / Ontario Energy Board](https://jobright.ai/jobs/info/6b12f1cc593d8542eff527c6?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | On Site | Dec 09 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
