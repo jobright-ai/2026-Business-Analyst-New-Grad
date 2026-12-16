@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Synerga Partners](synergapartners.com)** | **[Associate Business Analyst](https://jobright.ai/jobs/info/6b224db819685f257d0ad65e?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 16 |
+| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b224b9b93b485be5433dfc2?utm_campaign=Business%20Analyst&utm_source=1103)** | Atlanta | On Site | Dec 16 |
 | **[Synechron](http://www.synechron.com)** | **[ICT Business Analyst](https://jobright.ai/jobs/info/6b222093229dc368d4afb699?utm_campaign=Business%20Analyst&utm_source=1103)** | Melbourne, Victoria, Australia | On Site | Dec 15 |
 | **[Censeo Consulting Group](https://www.censeoconsulting.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b221c3419685f257d0accc5?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC, United States | Hybrid | Dec 15 |
 | **[Radius Recycling](https://radiusrecycling.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b21e3181622c669628ff4b8?utm_campaign=Business%20Analyst&utm_source=1103)** | Atlanta, GA, United States | Hybrid | Dec 15 |
@@ -111,7 +113,6 @@ For a complete list, click the following sortable link below:
 | **[HM Prison and Probation Service](http://www.gov.uk/hmpps)** | **[Business Administrator - Case Administrator OMU (Ref: 25067)](https://jobright.ai/jobs/info/6b1c335275a7562d0085bd29?utm_campaign=Business%20Analyst&utm_source=1103)** | Platt Bridge, England, United Kingdom | On Site | Dec 11 |
 | **[Synergy](http://www.synergybis.com)** | **[Technical Business Analyst](https://jobright.ai/jobs/info/6ae3c29dd45dc30fb7d2c5f3?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 11 |
 | **[Code First Girls](http://www.codefirstgirls.org.uk)** | **[Business Analyst (Government)](https://jobright.ai/jobs/info/6b1025444594df9bdec1a755?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 11 |
-| **[California Highway Patrol](https://www.chp.ca.gov/)** | **[ANALYST II](https://jobright.ai/jobs/info/6b1cde964818b9566e31b3a1?utm_campaign=Business%20Analyst&utm_source=1103)** | Yolo County, California, United States | On Site | Dec 10 |
 | **[Avanade](http://www.avanade.com)** | **[Analyst, ERP Business Analyst](https://jobright.ai/jobs/info/6b1b3c1db24cbc6d6832cf80?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, Ontario, Canada | Hybrid | Dec 10 |
 | **[General Dynamics Information Technology](https://www.gdit.com/)** | **[Business Process Analyst (State of Louisiana)](https://jobright.ai/jobs/info/6b1b0675e958dcd034886b51?utm_campaign=Business%20Analyst&utm_source=1103)** | Louisiana, United States | Remote | Dec 10 |
 | **[Empower](https://driveempower.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6aa7af282ed333b4ea5cbb70?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 10 |
@@ -128,8 +129,6 @@ For a complete list, click the following sortable link below:
 | **[DMC Engineering](https://www.dmcinfo.com/)** | **[Business Analyst (UIUC Spring 2027)](https://jobright.ai/jobs/info/6b1a112c75b6738bbb62d3ab?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, Illinois, United States | Hybrid | Dec 09 |
 | **[Minnesota Vikings](https://www.vikings.com/)** | **[Business Analytics & Insights Associate](https://jobright.ai/jobs/info/6b1a18ae3f510bd6ac4e8005?utm_campaign=Business%20Analyst&utm_source=1103)** | Eagan, MN, United States | On Site | Dec 09 |
 | **[Louisiana Economic Development](https://www.opportunitylouisiana.com/)** | **[Junior Business Analyst](https://jobright.ai/jobs/info/6b1a0c0635e133e07b9c062e?utm_campaign=Business%20Analyst&utm_source=1103)** | Lafayette, LA, United States | Hybrid | Dec 09 |
-| **[Hatch](https://www.hatch.com)** | **[Transit Business Analyst Job Details / Hatch](https://jobright.ai/jobs/info/6ab27c298254c44790e55652?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, CO, United States | On Site | Dec 09 |
-| ↳ | **[Transit Business Analyst](https://jobright.ai/jobs/info/6af82bd04ddfc50167b961b4?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, CO, United States | On Site | Dec 09 |
-| **[CGI](https://www.cgi.com)** | **[Junior Business Analyst](https://jobright.ai/jobs/info/6b1badbb17f3802e865b1934?utm_campaign=Business%20Analyst&utm_source=1103)** | Lafayette, LA, United States | Hybrid | Dec 09 |
-| ↳ | **[Junior Business Analyst](https://jobright.ai/jobs/info/6b1a579d251d77672327ed77?utm_campaign=Business%20Analyst&utm_source=1103)** | Lafayette, LA, United States | Hybrid | Dec 09 |
+| **[Hatch](https://www.hatch.com)** | **[Transit Business Analyst](https://jobright.ai/jobs/info/6af82bd04ddfc50167b961b4?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, CO, United States | On Site | Dec 09 |
+| ↳ | **[Transit Business Analyst Job Details / Hatch](https://jobright.ai/jobs/info/6ab27c298254c44790e55652?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, CO, United States | On Site | Dec 09 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
