@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Synerga Partners](synergapartners.com)** | **[Associate Business Analyst](https://jobright.ai/jobs/info/6b224db819685f257d0ad65e?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 16 |
 | **[Synechron](http://www.synechron.com)** | **[ICT Business Analyst](https://jobright.ai/jobs/info/6b222093229dc368d4afb699?utm_campaign=Business%20Analyst&utm_source=1103)** | Melbourne, Victoria, Australia | On Site | Dec 15 |
 | **[Censeo Consulting Group](https://www.censeoconsulting.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b221c3419685f257d0accc5?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC, United States | Hybrid | Dec 15 |
 | **[Radius Recycling](https://radiusrecycling.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b21e3181622c669628ff4b8?utm_campaign=Business%20Analyst&utm_source=1103)** | Atlanta, GA, United States | Hybrid | Dec 15 |
@@ -86,8 +85,8 @@ For a complete list, click the following sortable link below:
 | **[Central Michigan University](http://www.cmich.edu/)** | **[BUSINESS PROCESS ANALYST I/II/III/SR](https://jobright.ai/jobs/info/6b1fe648b85f755e2216c431?utm_campaign=Business%20Analyst&utm_source=1103)** | Mount Pleasant, MI, United States | Hybrid | Dec 14 |
 | **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
-| **[The University of Alabama](https://thewanderlustgroup.com)** | **[Business Systems Analyst I - CCHS](https://jobright.ai/jobs/info/6b20b259e8907145b65b7c4c?utm_campaign=Business%20Analyst&utm_source=1103)** | Tuscaloosa, AL, United States | On Site | Dec 13 |
-| ↳ | **[Business Systems Analyst I - CCHS](https://jobright.ai/jobs/info/6b20ab0fcc9b43b09beb6706?utm_campaign=Business%20Analyst&utm_source=1103)** | Tuscaloosa, AL, United States | On Site | Dec 13 |
+| **[The University of Alabama](https://thewanderlustgroup.com)** | **[Business Systems Analyst I - CCHS](https://jobright.ai/jobs/info/6b20ab0fcc9b43b09beb6706?utm_campaign=Business%20Analyst&utm_source=1103)** | Tuscaloosa, AL, United States | On Site | Dec 13 |
+| ↳ | **[Business Systems Analyst I - CCHS](https://jobright.ai/jobs/info/6b20b259e8907145b65b7c4c?utm_campaign=Business%20Analyst&utm_source=1103)** | Tuscaloosa, AL, United States | On Site | Dec 13 |
 | **[Corebridge Financial](https://www.corebridgefinancial.com)** | **[Business Analyst/Assistant - Supporting Asia Market](https://jobright.ai/jobs/info/6b209f6de336e7f922a2dd3d?utm_campaign=Business%20Analyst&utm_source=1103)** | Jersey City, NJ, United States | Hybrid | Dec 13 |
 | **[Boeing](https://www.boeing.com)** | **[Associate Business Process Analyst](https://jobright.ai/jobs/info/6b206d1c999440b862fdc5ba?utm_campaign=Business%20Analyst&utm_source=1103)** | Arlington, VA, United States | On Site | Dec 13 |
 | **[Mutual Trading Co., Inc.](https://lamtc.com/)** | **[ERP Business Process Coordinator](https://jobright.ai/jobs/info/6af4cc6ccbd2ee75d155d1dd?utm_campaign=Business%20Analyst&utm_source=1103)** | El Monte, CA, United States | On Site | Dec 13 |
