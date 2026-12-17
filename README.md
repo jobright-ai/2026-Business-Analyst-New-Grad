@@ -57,9 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Career Sprint](https://www.linkedin.com/company/86198890)** | **[Associate Business Analyst](https://jobright.ai/jobs/info/6b24000879cb96bfd8bef4d8?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | On Site | Dec 17 |
 | **[Old National Bank](http://www.oldnational.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b04c23058147eafa2995f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Lake Elmo, MN, United States | On Site | Dec 17 |
 | **[The Royal Society](https://royalsociety.org/topics-policy/industry-innovation/enterprise-fund/)** | **[Junior Technical Business Analyst (PowerPlatform)](https://jobright.ai/jobs/info/6b23bb3ad32cd76f641e3bb6?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 17 |
+| **[EOSYS](https://eosysgroup.com)** | **[Business Analyst, Analytics & Benchmarking](https://jobright.ai/jobs/info/6b240a0079cb96bfd8bef968?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | On Site | Dec 17 |
 | **[PNC](http://www.pnc.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b22e0a9665b591caac3e03f?utm_campaign=Business%20Analyst&utm_source=1103)** | East Brunswick, NJ, United States | On Site | Dec 16 |
 | **[Alter Domus](http://www.alterdomus.com)** | **[Business Analyst Job Details / Alter Domus](https://jobright.ai/jobs/info/6b22fa961088b4cc18e461e5?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 16 |
 | **[New York State Department of Taxation and Finance](http://www.tax.ny.gov/)** | **[Business Systems Analyst 1 (NY HELPS)](https://jobright.ai/jobs/info/6b2329f7a6f00505d4e6674d?utm_campaign=Business%20Analyst&utm_source=1103)** | Albany, NY, United States | Hybrid | Dec 16 |
