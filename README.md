@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[The Royal Society](https://royalsociety.org/topics-policy/industry-innovation/enterprise-fund/)** | **[Junior Technical Business Analyst (PowerPlatform)](https://jobright.ai/jobs/info/6b23bb3ad32cd76f641e3bb6?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 17 |
+| **[Aldenaire](https://www.linkedin.com/company/101392937)** | **[Associate - Business Analyst](https://jobright.ai/jobs/info/6b23b218d32cd76f641e3a49?utm_campaign=Business%20Analyst&utm_source=1103)** | Dallas County, Texas, United States | On Site | Dec 17 |
 | **[PNC](http://www.pnc.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b22e0a9665b591caac3e03f?utm_campaign=Business%20Analyst&utm_source=1103)** | East Brunswick, NJ, United States | On Site | Dec 16 |
 | **[Alter Domus](http://www.alterdomus.com)** | **[Business Analyst Job Details / Alter Domus](https://jobright.ai/jobs/info/6b22fa961088b4cc18e461e5?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 16 |
 | **[New York State Department of Taxation and Finance](http://www.tax.ny.gov/)** | **[Business Systems Analyst 1 (NY HELPS)](https://jobright.ai/jobs/info/6b2329f7a6f00505d4e6674d?utm_campaign=Business%20Analyst&utm_source=1103)** | Albany, NY, United States | Hybrid | Dec 16 |
@@ -98,8 +100,8 @@ For a complete list, click the following sortable link below:
 | **[BAE Systems](http://www.baesystems.com)** | **[Business Analyst I](https://jobright.ai/jobs/info/6b206ae7b60c288f0739ce80?utm_campaign=Business%20Analyst&utm_source=1103)** | Reston, VA, United States | On Site | Dec 14 |
 | **[Caltrol Inc.](http://caltrol.com)** | **[Business Improvement Specialist I](https://jobright.ai/jobs/info/6b205e32999440b862fdc11c?utm_campaign=Business%20Analyst&utm_source=1103)** | Las Vegas, NV, United States | On Site | Dec 14 |
 | **[Central Michigan University](http://www.cmich.edu/)** | **[BUSINESS PROCESS ANALYST I/II/III/SR](https://jobright.ai/jobs/info/6b1fe648b85f755e2216c431?utm_campaign=Business%20Analyst&utm_source=1103)** | Mount Pleasant, MI, United States | Hybrid | Dec 14 |
-| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
+| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
 | **[The University of Alabama](https://thewanderlustgroup.com)** | **[Business Systems Analyst I - CCHS](https://jobright.ai/jobs/info/6b20ab0fcc9b43b09beb6706?utm_campaign=Business%20Analyst&utm_source=1103)** | Tuscaloosa, AL, United States | On Site | Dec 13 |
 | ↳ | **[Business Systems Analyst I - CCHS](https://jobright.ai/jobs/info/6b20b259e8907145b65b7c4c?utm_campaign=Business%20Analyst&utm_source=1103)** | Tuscaloosa, AL, United States | On Site | Dec 13 |
 | **[Corebridge Financial](https://www.corebridgefinancial.com)** | **[Business Analyst/Assistant - Supporting Asia Market](https://jobright.ai/jobs/info/6b209f6de336e7f922a2dd3d?utm_campaign=Business%20Analyst&utm_source=1103)** | Jersey City, NJ, United States | Hybrid | Dec 13 |
@@ -126,5 +128,4 @@ For a complete list, click the following sortable link below:
 | **[Code First Girls](http://www.codefirstgirls.org.uk)** | **[Business Analyst (Government)](https://jobright.ai/jobs/info/6b1025444594df9bdec1a755?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 11 |
 | **[Avanade](http://www.avanade.com)** | **[Analyst, ERP Business Analyst](https://jobright.ai/jobs/info/6b1b3c1db24cbc6d6832cf80?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, Ontario, Canada | Hybrid | Dec 10 |
 | **[Empower](https://driveempower.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6aa7af282ed333b4ea5cbb70?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 10 |
-| **[Fidelity Canada](https://www.fidelity.ca)** | **[Business Analyst - Fidelity Wealth](https://jobright.ai/jobs/info/6ac63a7ed9621c5b283a7b68?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | Hybrid | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
