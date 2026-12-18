@@ -57,9 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Daiichi Sankyo](https://daiichisankyo.us)** | **[Global Business Process Transformation](https://jobright.ai/jobs/info/6b255bd38adab3bec56085e8?utm_campaign=Business%20Analyst&utm_source=1103)** | Basking Ridge, NJ, United States | On Site | Dec 18 |
 | **[Pacific Gas and Electric Company](https://www.pge.com/)** | **[Business Analyst, Associate](https://jobright.ai/jobs/info/6b244b5ee1324869ae9fecde?utm_campaign=Business%20Analyst&utm_source=1103)** | Auburn | Hybrid | Dec 18 |
 | **[Willow Processing](https://www.willowprocessing.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2551c0095adb9185283f3d?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 18 |
-| **[Aldenaire](https://www.linkedin.com/company/101392937)** | **[Associate Business Analyst](https://jobright.ai/jobs/info/6b255006095adb9185283e54?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago Heights, IL, United States | On Site | Dec 18 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Associate Business Manager](https://jobright.ai/jobs/info/6acfd28a2cc4e9d17e90aa7e?utm_campaign=Business%20Analyst&utm_source=1103)** | Charlotte, NC, United States | Hybrid | Dec 18 |
 | **[Formosa Plastics Corporation, U.S.A.](https://www.fpcusa.com)** | **[Business Systems Coordinator](https://jobright.ai/jobs/info/6ae2b35f1f9d9308370b3d1c?utm_campaign=Business%20Analyst&utm_source=1103)** | Livingston, NJ, United States | On Site | Dec 18 |
 | **[General Dynamics Information Technology](https://www.gdit.com/)** | **[Business Process Analyst](https://jobright.ai/jobs/info/6b24be4c79cb96bfd8bf47e9?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC, United States | Hybrid | Dec 18 |
