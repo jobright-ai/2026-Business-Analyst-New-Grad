@@ -58,6 +58,7 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[American Honda Motor Company, Inc.](https://www.honda.com)** | **[Business Systems Analyst](https://jobright.ai/jobs/info/6b2436b1155d4348d2e2d1e6?utm_campaign=Business%20Analyst&utm_source=1103)** | Marysville, OH, United States | Hybrid | Dec 17 |
+| **[Accenture Federal Services](https://www.afs.com)** | **[ServiceNow Business Analyst](https://jobright.ai/jobs/info/6ac928c1fe8f33a85d5027fb?utm_campaign=Business%20Analyst&utm_source=1103)** | Suitland, MD, United States | Hybrid | Dec 17 |
 | **[General Atomics Aeronautical Systems](https://ga-asi.com)** | **[Business Process Analyst](https://jobright.ai/jobs/info/6b24383479cb96bfd8bf15b0?utm_campaign=Business%20Analyst&utm_source=1103)** | Poway, CA, United States | On Site | Dec 17 |
 | **[Worldgate, llc](https://worldgatellc.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b11bb1d3e3468f6f3dba95e?utm_campaign=Business%20Analyst&utm_source=1103)** | Philadelphia, PA, United States | On Site | Dec 17 |
 | **[General Atomics](http://www.ga.com)** | **[Business Process Analyst](https://jobright.ai/jobs/info/6b243711155d4348d2e2d1f4?utm_campaign=Business%20Analyst&utm_source=1103)** | Poway, CA, United States | On Site | Dec 17 |
@@ -103,7 +104,6 @@ For a complete list, click the following sortable link below:
 | **[Redaptive](http://redaptive.com)** | **[Business Analytics Associate](https://jobright.ai/jobs/info/6b208eb0a3e8a71b2c7e11db?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, CO, United States | Hybrid | Dec 14 |
 | **[Fannie Mae](http://www.fanniemae.com)** | **[Campus – Analytics & Modeling Program Associate](https://jobright.ai/jobs/info/6b21a3bbf16ddea9fb4c120d?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC, United States | On Site | Dec 14 |
 | **[PAM Transport](https://www.pamtransport.com/)** | **[Associate Business Analyst](https://jobright.ai/jobs/info/6b21a3933e9ec7da8310ca2b?utm_campaign=Business%20Analyst&utm_source=1103)** | Tontitown, AR, United States | On Site | Dec 14 |
-| **[Moody's Analytics](https://www.moodys.com)** | **[Data Operations Specialist II](https://jobright.ai/jobs/info/6b21a73b3e9ec7da8310ceef?utm_campaign=Business%20Analyst&utm_source=1103)** | San Francisco, CA, United States | On Site | Dec 14 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Business Manager](https://jobright.ai/jobs/info/6b09c5e60dcf7f64923b52ca?utm_campaign=Business%20Analyst&utm_source=1103)** | Vancouver, BC, Canada | Remote | Dec 14 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Business Analyst I](https://jobright.ai/jobs/info/6b206ae7b60c288f0739ce80?utm_campaign=Business%20Analyst&utm_source=1103)** | Reston, VA, United States | On Site | Dec 14 |
 | **[Caltrol Inc.](http://caltrol.com)** | **[Business Improvement Specialist I](https://jobright.ai/jobs/info/6b205e32999440b862fdc11c?utm_campaign=Business%20Analyst&utm_source=1103)** | Las Vegas, NV, United States | On Site | Dec 14 |
