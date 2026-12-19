@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Xcel Blue](https://www.linkedin.com/company/108270909)** | **[Associate Business Analyst](https://jobright.ai/jobs/info/6b26b4558c05d77f4126a1b3?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | On Site | Dec 19 |
 | **[Procter & Gamble](https://us.pg.com)** | **[Business Technology Analyst,  Researcher- Product and Process Innovator](https://jobright.ai/jobs/info/6b25ad2a8c05d77f41266eeb?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | On Site | Dec 18 |
 | **[onsemi](http://www.onsemi.com)** | **[ANALYST ASSOC, BUSINESS OPERATIONS](https://jobright.ai/jobs/info/6b259478095adb9185286314?utm_campaign=Business%20Analyst&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 18 |
 | **[Pacific Gas and Electric Company](https://www.pge.com/)** | **[Business Analyst, Associate](https://jobright.ai/jobs/info/6b244b5ee1324869ae9fecde?utm_campaign=Business%20Analyst&utm_source=1103)** | Auburn | Hybrid | Dec 18 |
@@ -116,10 +115,10 @@ For a complete list, click the following sortable link below:
 | **[BAE Systems](http://www.baesystems.com)** | **[Business Analyst I](https://jobright.ai/jobs/info/6b206ae7b60c288f0739ce80?utm_campaign=Business%20Analyst&utm_source=1103)** | Reston, VA, United States | On Site | Dec 14 |
 | **[Caltrol Inc.](http://caltrol.com)** | **[Business Improvement Specialist I](https://jobright.ai/jobs/info/6b205e32999440b862fdc11c?utm_campaign=Business%20Analyst&utm_source=1103)** | Las Vegas, NV, United States | On Site | Dec 14 |
 | **[Central Michigan University](http://www.cmich.edu/)** | **[BUSINESS PROCESS ANALYST I/II/III/SR](https://jobright.ai/jobs/info/6b1fe648b85f755e2216c431?utm_campaign=Business%20Analyst&utm_source=1103)** | Mount Pleasant, MI, United States | Hybrid | Dec 14 |
-| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
-| **[The University of Alabama](https://thewanderlustgroup.com)** | **[Business Systems Analyst I - CCHS](https://jobright.ai/jobs/info/6b20ab0fcc9b43b09beb6706?utm_campaign=Business%20Analyst&utm_source=1103)** | Tuscaloosa, AL, United States | On Site | Dec 13 |
-| ↳ | **[Business Systems Analyst I - CCHS](https://jobright.ai/jobs/info/6b20b259e8907145b65b7c4c?utm_campaign=Business%20Analyst&utm_source=1103)** | Tuscaloosa, AL, United States | On Site | Dec 13 |
+| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
+| **[The University of Alabama](https://thewanderlustgroup.com)** | **[Business Systems Analyst I - CCHS](https://jobright.ai/jobs/info/6b20b259e8907145b65b7c4c?utm_campaign=Business%20Analyst&utm_source=1103)** | Tuscaloosa, AL, United States | On Site | Dec 13 |
+| ↳ | **[Business Systems Analyst I - CCHS](https://jobright.ai/jobs/info/6b20ab0fcc9b43b09beb6706?utm_campaign=Business%20Analyst&utm_source=1103)** | Tuscaloosa, AL, United States | On Site | Dec 13 |
 | **[Corebridge Financial](https://www.corebridgefinancial.com)** | **[Business Analyst/Assistant - Supporting Asia Market](https://jobright.ai/jobs/info/6b209f6de336e7f922a2dd3d?utm_campaign=Business%20Analyst&utm_source=1103)** | Jersey City, NJ, United States | Hybrid | Dec 13 |
 | **[Boeing](https://www.boeing.com)** | **[Associate Business Process Analyst](https://jobright.ai/jobs/info/6b206d1c999440b862fdc5ba?utm_campaign=Business%20Analyst&utm_source=1103)** | Arlington, VA, United States | On Site | Dec 13 |
 | **[Mutual Trading Co., Inc.](https://lamtc.com/)** | **[ERP Business Process Coordinator](https://jobright.ai/jobs/info/6af4cc6ccbd2ee75d155d1dd?utm_campaign=Business%20Analyst&utm_source=1103)** | El Monte, CA, United States | On Site | Dec 13 |
