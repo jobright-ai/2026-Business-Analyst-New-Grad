@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Klyros Growth Solutions](https://www.linkedin.com/company/92936762)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2823ae8adab3bec56116e3?utm_campaign=Business%20Analyst&utm_source=1103)** | Austin, TX, United States | On Site | Dec 20 |
 | **[Public Consulting Group](http://www.publicconsultinggroup.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6aee3116d20350c7a507a373?utm_campaign=Business%20Analyst&utm_source=1103)** | Hawaii, United States | Remote | Dec 20 |
 | **[Procter & Gamble](https://us.pg.com)** | **[Business Technology Analyst,  Researcher- Product and Process Innovator](https://jobright.ai/jobs/info/6b25ad2a8c05d77f41266eeb?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | On Site | Dec 18 |
 | **[onsemi](http://www.onsemi.com)** | **[ANALYST ASSOC, BUSINESS OPERATIONS](https://jobright.ai/jobs/info/6b259478095adb9185286314?utm_campaign=Business%20Analyst&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 18 |
@@ -116,8 +117,8 @@ For a complete list, click the following sortable link below:
 | **[BAE Systems](http://www.baesystems.com)** | **[Business Analyst I](https://jobright.ai/jobs/info/6b206ae7b60c288f0739ce80?utm_campaign=Business%20Analyst&utm_source=1103)** | Reston, VA, United States | On Site | Dec 14 |
 | **[Caltrol Inc.](http://caltrol.com)** | **[Business Improvement Specialist I](https://jobright.ai/jobs/info/6b205e32999440b862fdc11c?utm_campaign=Business%20Analyst&utm_source=1103)** | Las Vegas, NV, United States | On Site | Dec 14 |
 | **[Central Michigan University](http://www.cmich.edu/)** | **[BUSINESS PROCESS ANALYST I/II/III/SR](https://jobright.ai/jobs/info/6b1fe648b85f755e2216c431?utm_campaign=Business%20Analyst&utm_source=1103)** | Mount Pleasant, MI, United States | Hybrid | Dec 14 |
-| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
+| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 14 |
 | **[The University of Alabama](https://thewanderlustgroup.com)** | **[Business Systems Analyst I - CCHS](https://jobright.ai/jobs/info/6b20ab0fcc9b43b09beb6706?utm_campaign=Business%20Analyst&utm_source=1103)** | Tuscaloosa, AL, United States | On Site | Dec 13 |
 | ↳ | **[Business Systems Analyst I - CCHS](https://jobright.ai/jobs/info/6b20b259e8907145b65b7c4c?utm_campaign=Business%20Analyst&utm_source=1103)** | Tuscaloosa, AL, United States | On Site | Dec 13 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
