@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Brilyon Ventures](brilyonventures.com)** | **[Associate Business Analyst](https://jobright.ai/jobs/info/6b28f82a095adb918528ecc9?utm_campaign=Business%20Analyst&utm_source=1103)** | Dallas, TX, United States | On Site | Dec 21 |
 | **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 21 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 21 |
 | **[Public Consulting Group](http://www.publicconsultinggroup.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6aee3116d20350c7a507a373?utm_campaign=Business%20Analyst&utm_source=1103)** | Hawaii, United States | Remote | Dec 20 |
@@ -71,10 +70,9 @@ For a complete list, click the following sortable link below:
 | **[Willow Processing](https://www.willowprocessing.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2551c0095adb9185283f3d?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 18 |
 | **[Formosa Plastics Corporation, U.S.A.](https://www.fpcusa.com)** | **[Business Systems Coordinator](https://jobright.ai/jobs/info/6ae2b35f1f9d9308370b3d1c?utm_campaign=Business%20Analyst&utm_source=1103)** | Livingston, NJ, United States | On Site | Dec 18 |
 | **[General Dynamics Information Technology](https://www.gdit.com/)** | **[Business Process Analyst](https://jobright.ai/jobs/info/6b24be4c79cb96bfd8bf47e9?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC, United States | Hybrid | Dec 18 |
-| **[The University of Alabama](https://thewanderlustgroup.com)** | **[ERA Business Analyst I](https://jobright.ai/jobs/info/6b259c1f6b78cb6383706981?utm_campaign=Business%20Analyst&utm_source=1103)** | Alabama, United States | On Site | Dec 17 |
+| **[The University of Alabama](https://thewanderlustgroup.com)** | **[ERA Business Analyst I](https://jobright.ai/jobs/info/6b25a3f08c05d77f41266b64?utm_campaign=Business%20Analyst&utm_source=1103)** | Alabama, United States | On Site | Dec 17 |
 | **[Blue Cross and Blue Shield of Minnesota](https://www.bluecrossmn.com)** | **[Associate Operations Business Analyst - Claims](https://jobright.ai/jobs/info/6b259afd8c05d77f41266644?utm_campaign=Business%20Analyst&utm_source=1103)** | Eagan, MN, United States | Hybrid | Dec 17 |
 | **[Procter & Gamble](https://us.pg.com)** | **[Business Technology Analyst, Researcher- Product and Process Innovator](https://jobright.ai/jobs/info/6b25f00f8c05d77f41268944?utm_campaign=Business%20Analyst&utm_source=1103)** | Mason, OH, United States | On Site | Dec 17 |
-| **[TPXimpact | B Corp™](https://www.tpximpact.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b24b223dd3113ef3f1a848f?utm_campaign=Business%20Analyst&utm_source=1103)** | United Kingdom | Hybrid | Dec 17 |
 | **[The MIL Corporation](https://www.milcorp.com/)** | **[Business Analysis, Junior Analyst](https://jobright.ai/jobs/info/6b28a56f8c05d77f4126e24c?utm_campaign=Business%20Analyst&utm_source=1103)** | North Charleston, SC, United States | On Site | Dec 17 |
 | **[Maricopa County](http://www.maricopa.gov)** | **[Business Analyst](https://jobright.ai/jobs/info/6b24110fe1324869ae9fca4a?utm_campaign=Business%20Analyst&utm_source=1103)** | Phoenix, AZ, United States | Hybrid | Dec 17 |
 | **[National Basketball Association (NBA)](http://www.nba.com)** | **[Business Analyst, Team Ticketing, Premium & Game Experience](https://jobright.ai/jobs/info/6b25e43214df4cb6e63c7d57?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 17 |
