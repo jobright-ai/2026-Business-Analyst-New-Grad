@@ -115,5 +115,4 @@ For a complete list, click the following sortable link below:
 | **[PAM Transport](https://www.pamtransport.com/)** | **[Associate Business Analyst](https://jobright.ai/jobs/info/6b21a3933e9ec7da8310ca2b?utm_campaign=Business%20Analyst&utm_source=1103)** | Tontitown, AR, United States | On Site | Dec 14 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Business Manager](https://jobright.ai/jobs/info/6b09c5e60dcf7f64923b52ca?utm_campaign=Business%20Analyst&utm_source=1103)** | Vancouver, BC, Canada | Remote | Dec 14 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Business Analyst I](https://jobright.ai/jobs/info/6b206ae7b60c288f0739ce80?utm_campaign=Business%20Analyst&utm_source=1103)** | Reston, VA, United States | On Site | Dec 14 |
-| **[Caltrol Inc.](http://caltrol.com)** | **[Business Improvement Specialist I](https://jobright.ai/jobs/info/6b205e32999440b862fdc11c?utm_campaign=Business%20Analyst&utm_source=1103)** | Las Vegas, NV, United States | On Site | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
