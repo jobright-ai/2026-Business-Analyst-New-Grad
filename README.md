@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[AlphaBOLD](https://www.alphabold.com/)** | **[Business Technology Analyst](https://jobright.ai/jobs/info/6b2ae3110f76006e96e0d6f9?utm_campaign=Business%20Analyst&utm_source=1103)** | Carlsbad, CA 92011, United States | On Site | Dec 22 |
 | **[MetroStar](http://www.metrostarsystems.com)** | **[Associate Business Analyst (6930)](https://jobright.ai/jobs/info/6b185f1f9ba6f7c1231d4aa6?utm_campaign=Business%20Analyst&utm_source=1103)** | Reston, VA, United States | On Site | Dec 22 |
 | **[Oxley Group](http://www.oxleygroup.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2aa8bc2c400b47be4a206f?utm_campaign=Business%20Analyst&utm_source=1103)** | Ulverston, England, United Kingdom | On Site | Dec 22 |
 | **[Westinghouse Electric Company](http://www.westinghousenuclear.com)** | **[Business Systems and Tools Specialist - Early Career Leadership Development Program](https://jobright.ai/jobs/info/6b2a9b5f90afa188b0bccc07?utm_campaign=Business%20Analyst&utm_source=1103)** | Cranberry Township, PA, United States | Hybrid | Dec 21 |
@@ -107,5 +108,4 @@ For a complete list, click the following sortable link below:
 | **[Nuffield Health Brentwood Hospital](https://www.nuffieldhealth.com/hospitals/brentwood)** | **[Business Administrator (Bank)](https://jobright.ai/jobs/info/6b22d493665b591caac3cc38?utm_campaign=Business%20Analyst&utm_source=1103)** | Brentwood, England, United Kingdom | On Site | Dec 16 |
 | **[Aecon Group Inc.](http://www.aecon.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b21a909232bf49fe2e7466c?utm_campaign=Business%20Analyst&utm_source=1103)** | Hamilton, ON, Canada | On Site | Dec 16 |
 | **[QinetiQ](http://www.qinetiq.com)** | **[Business Change Analyst Graduate - GRP 2027 Job Details / QinetiQ](https://jobright.ai/jobs/info/6b228733714c4b0694cec259?utm_campaign=Business%20Analyst&utm_source=1103)** | Farnborough, England, United Kingdom | On Site | Dec 16 |
-| **[Mass General Brigham](https://www.massgeneralbrigham.org)** | **[Business Planning Analyst, Sustain Analytics](https://jobright.ai/jobs/info/6b23315493b485be5434565a?utm_campaign=Business%20Analyst&utm_source=1103)** | Somerville, MA, United States | Remote | Dec 15 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
