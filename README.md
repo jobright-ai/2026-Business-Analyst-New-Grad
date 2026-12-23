@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Mutual of Omaha](http://www.mutualofomaha.com)** | **[Business Systems Analyst-Retail Solutions](https://jobright.ai/jobs/info/6b2c387fb9c5ea21ace0c2e8?utm_campaign=Business%20Analyst&utm_source=1103)** | Omaha, NE, United States | Remote | Dec 23 |
 | **[CGS Federal (Contact Government Services)](https://cgsfederal.com/)** | **[Business Process Designer (BPD) – Junior](https://jobright.ai/jobs/info/69c4304133eecf31079457e4?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC | On Site | Dec 23 |
 | **[BDO Canada](http://www.bdo.ca/en/pages/default.aspx)** | **[Business Analyst, BizApps (New Grad) - May 2027 or September 2027](https://jobright.ai/jobs/info/6b2c087da09435ffa576f9ef?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, Ontario, Canada | Hybrid | Dec 23 |
 | **[HM Revenue & Customs](https://www.gov.uk/government/organisations/hm-revenue-customs)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2c2260c59bb841665fbf4f?utm_campaign=Business%20Analyst&utm_source=1103)** | Cardiff, Wales, United Kingdom | Hybrid | Dec 23 |
@@ -66,8 +67,10 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10bf8933287d37337510?utm_campaign=Business%20Analyst&utm_source=1103)** | Edinburgh, Scotland, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10c97906d2159fe48673?utm_campaign=Business%20Analyst&utm_source=1103)** | Bristol, England, United Kingdom | Hybrid | Dec 23 |
 | **[Optum](https://nm.optum.com)** | **[Eligibility Business Analyst - Remote](https://jobright.ai/jobs/info/6b2bf550b9c5ea21ace09dbb?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 22 |
+| **[SKYGRiD](https://skygrid.ca)** | **[Junior Business Analyst](https://jobright.ai/jobs/info/6b2c35657906d2159fe49bb1?utm_campaign=Business%20Analyst&utm_source=1103)** | Mississauga, ON, Canada | On Site | Dec 22 |
 | **[Atlas Copco Group](https://www.atlascopcogroup.com)** | **[Business Process Development Trainee (IMPACT Program)](https://jobright.ai/jobs/info/6b2b10ad90afa188b0bd05f7?utm_campaign=Business%20Analyst&utm_source=1103)** | Rock Hill, SC, United States | Hybrid | Dec 22 |
 | **[UnitedHealth Group](https://www.unitedhealthgroup.com/)** | **[Eligibility Business Analyst - Remote](https://jobright.ai/jobs/info/6b2bf8c98933287d373368e4?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 22 |
+| **[Centene Corporation](http://centene.com)** | **[Business Analyst I](https://jobright.ai/jobs/info/6b2c34437906d2159fe49b04?utm_campaign=Business%20Analyst&utm_source=1103)** | Missouri, United States | Remote | Dec 22 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Business Transform Analyst I](https://jobright.ai/jobs/info/6b2aed9afa9450e2fd07d39c?utm_campaign=Business%20Analyst&utm_source=1103)** | Winchester, VA, United States | Hybrid | Dec 22 |
 | **[PNC](http://www.pnc.com)** | **[Business Analyst - Data, Modeling & Analytics](https://jobright.ai/jobs/info/6b2aacba2c400b47be4a221f?utm_campaign=Business%20Analyst&utm_source=1103)** | East Brunswick, NJ, United States | On Site | Dec 22 |
 | **[MetroStar](http://www.metrostarsystems.com)** | **[Associate Business Analyst (6930)](https://jobright.ai/jobs/info/6b185f1f9ba6f7c1231d4aa6?utm_campaign=Business%20Analyst&utm_source=1103)** | Reston, VA, United States | On Site | Dec 22 |
@@ -107,5 +110,4 @@ For a complete list, click the following sortable link below:
 | **[Old National Bank](http://www.oldnational.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b04c23058147eafa2995f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Lake Elmo, MN, United States | On Site | Dec 17 |
 | **[The Royal Society](https://royalsociety.org/topics-policy/industry-innovation/enterprise-fund/)** | **[Junior Technical Business Analyst (PowerPlatform)](https://jobright.ai/jobs/info/6b23bb3ad32cd76f641e3bb6?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 17 |
 | **[EOSYS](https://eosysgroup.com)** | **[Business Analyst, Analytics & Benchmarking](https://jobright.ai/jobs/info/6b240a0079cb96bfd8bef968?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | On Site | Dec 17 |
-| **[New Jersey Courts](https://www.njcourts.gov/)** | **[Business Analyst (Information Technology Analyst 1)](https://jobright.ai/jobs/info/6b25277f095adb918528333d?utm_campaign=Business%20Analyst&utm_source=1103)** | Trenton, NJ, United States | Hybrid | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
