@@ -57,7 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[National Hockey League (NHL)](http://nhl.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2d92fa01d02c0be7f130b2?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 24 |
+| **[National Hockey League (NHL)](http://nhl.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2d938b01d02c0be7f130ba?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 24 |
+| **[SCCI](https://www.teamscci.com/)** | **[Business Analyst I](https://jobright.ai/jobs/info/6b29906e095adb9185292943?utm_campaign=Business%20Analyst&utm_source=1103)** | King George, VA, United States | On Site | Dec 24 |
 | **[Janus Henderson Investors](https://www.janushenderson.com/henderson)** | **[Associate Business Architect](https://jobright.ai/jobs/info/6b0862c10bb3d71a6231aea1?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, CO, United States | Hybrid | Dec 24 |
 | **[Central Michigan University](http://www.cmich.edu/)** | **[BUSINESS PROCESS ANALYST I/II/III/SR](https://jobright.ai/jobs/info/6b1fe648b85f755e2216c431?utm_campaign=Business%20Analyst&utm_source=1103)** | Mount Pleasant, MI, United States | Hybrid | Dec 23 |
 | **[SKYGRiD](https://skygrid.ca)** | **[Junior Business Analyst](https://jobright.ai/jobs/info/6b2c35657906d2159fe49bb1?utm_campaign=Business%20Analyst&utm_source=1103)** | Mississauga, ON, Canada | On Site | Dec 23 |
@@ -83,7 +84,6 @@ For a complete list, click the following sortable link below:
 | **[Guidehouse](https://guidehouse.com)** | **[DHS Business Analyst](https://jobright.ai/jobs/info/6ac53c90064da25272e15978?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC, United States | On Site | Dec 21 |
 | **[Wipro](https://www.wipro.com/)** | **[BUSINESS ANALYST L3](https://jobright.ai/jobs/info/6b2aa95d82ee6486b0b524a6?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 21 |
 | **[Guardian Recovery](https://www.guardianrecovery.com)** | **[BUSINESS ANALYST](https://jobright.ai/jobs/info/6b171a8e846376c5e53c857a?utm_campaign=Business%20Analyst&utm_source=1103)** | Delray Beach, FL, United States | On Site | Dec 21 |
-| **[SCCI](https://www.teamscci.com/)** | **[Business Analyst I](https://jobright.ai/jobs/info/6b29906e095adb9185292943?utm_campaign=Business%20Analyst&utm_source=1103)** | King George, VA, United States | On Site | Dec 21 |
 | **[Northwestern University](https://www.northwestern.edu)** | **[Business Coordinator](https://jobright.ai/jobs/info/6b29a8ed095adb918529350e?utm_campaign=Business%20Analyst&utm_source=1103)** | Evanston, IL, United States | On Site | Dec 21 |
 | **[G-III Apparel Group](https://www.giii.com/)** | **[Retail Business Analyst](https://jobright.ai/jobs/info/6b2933b48adab3bec5613a5d?utm_campaign=Business%20Analyst&utm_source=1103)** | New York City, NY, United States | On Site | Dec 21 |
 | **[Embrava](https://www.embrava.com/)** | **[Technical Business Analyst](https://jobright.ai/jobs/info/6b292a4c095adb918528f569?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 21 |
