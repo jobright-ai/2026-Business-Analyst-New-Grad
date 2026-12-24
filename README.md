@@ -106,6 +106,4 @@ For a complete list, click the following sortable link below:
 | **[American Honda Motor Company, Inc.](https://www.honda.com)** | **[Business Systems Analyst](https://jobright.ai/jobs/info/6b2436b1155d4348d2e2d1e6?utm_campaign=Business%20Analyst&utm_source=1103)** | Marysville, OH, United States | Hybrid | Dec 17 |
 | **[Accenture Federal Services](https://www.afs.com)** | **[ServiceNow Business Analyst](https://jobright.ai/jobs/info/6ac928c1fe8f33a85d5027fb?utm_campaign=Business%20Analyst&utm_source=1103)** | Suitland, MD, United States | Hybrid | Dec 17 |
 | **[Worldgate, llc](https://worldgatellc.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b11bb1d3e3468f6f3dba95e?utm_campaign=Business%20Analyst&utm_source=1103)** | Philadelphia, PA, United States | On Site | Dec 17 |
-| **[MongoDB](https://www.mongodb.com)** | **[Business Operations Analyst](https://jobright.ai/jobs/info/6b2413ce4f423626a864c346?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 17 |
-| **[Aretum](https://www.aretum.com)** | **[Business Systems Analyst I](https://jobright.ai/jobs/info/6af7647de3d8d612bf422ec5?utm_campaign=Business%20Analyst&utm_source=1103)** | Vienna, VA, United States | On Site | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
