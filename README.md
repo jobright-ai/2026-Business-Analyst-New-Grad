@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[National Hockey League (NHL)](http://nhl.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2d938b01d02c0be7f130ba?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 24 |
+| **[National Hockey League (NHL)](http://nhl.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2d92fa01d02c0be7f130b2?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 24 |
 | **[SCCI](https://www.teamscci.com/)** | **[Business Analyst I](https://jobright.ai/jobs/info/6b29906e095adb9185292943?utm_campaign=Business%20Analyst&utm_source=1103)** | King George, VA, United States | On Site | Dec 24 |
 | **[Janus Henderson Investors](https://www.janushenderson.com/henderson)** | **[Associate Business Architect](https://jobright.ai/jobs/info/6b0862c10bb3d71a6231aea1?utm_campaign=Business%20Analyst&utm_source=1103)** | Denver, CO, United States | Hybrid | Dec 24 |
 | **[Central Michigan University](http://www.cmich.edu/)** | **[BUSINESS PROCESS ANALYST I/II/III/SR](https://jobright.ai/jobs/info/6b1fe648b85f755e2216c431?utm_campaign=Business%20Analyst&utm_source=1103)** | Mount Pleasant, MI, United States | Hybrid | Dec 23 |
@@ -66,8 +66,8 @@ For a complete list, click the following sortable link below:
 | **[CGS Federal (Contact Government Services)](https://cgsfederal.com/)** | **[Business Process Designer (BPD) – Junior](https://jobright.ai/jobs/info/69c4304133eecf31079457e4?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC | On Site | Dec 23 |
 | **[BDO Canada](http://www.bdo.ca/en/pages/default.aspx)** | **[Business Analyst, BizApps (New Grad) - May 2027 or September 2027](https://jobright.ai/jobs/info/6b2c087da09435ffa576f9ef?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, Ontario, Canada | Hybrid | Dec 23 |
 | **[HM Revenue & Customs](https://www.gov.uk/government/organisations/hm-revenue-customs)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2c2260c59bb841665fbf4f?utm_campaign=Business%20Analyst&utm_source=1103)** | Cardiff, Wales, United Kingdom | Hybrid | Dec 23 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2bf4d93e6a59afa76ca3e3?utm_campaign=Business%20Analyst&utm_source=1103)** | Leeds, England, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2bf4d93e6a59afa76ca3e2?utm_campaign=Business%20Analyst&utm_source=1103)** | Salford, England, United Kingdom | Hybrid | Dec 23 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2bf4d93e6a59afa76ca3e3?utm_campaign=Business%20Analyst&utm_source=1103)** | Leeds, England, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10bf8933287d37337510?utm_campaign=Business%20Analyst&utm_source=1103)** | Edinburgh, Scotland, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10c87906d2159fe48670?utm_campaign=Business%20Analyst&utm_source=1103)** | Telford, England, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10c97906d2159fe48673?utm_campaign=Business%20Analyst&utm_source=1103)** | Bristol, England, United Kingdom | Hybrid | Dec 23 |
