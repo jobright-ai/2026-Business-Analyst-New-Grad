@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Amey](https://www.ameydefenceservices.co.uk)** | **[Business Graduate Job Details / ameygroupi](https://jobright.ai/jobs/info/6b120ff7d9699dd7c0d91b19?utm_campaign=Business%20Analyst&utm_source=1103)** | Abingdon, England, United Kingdom | Hybrid | Dec 24 |
 | **[National Hockey League (NHL)](http://nhl.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2d92fa01d02c0be7f130b2?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 24 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2d938b01d02c0be7f130ba?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 24 |
 | **[SCCI](https://www.teamscci.com/)** | **[Business Analyst I](https://jobright.ai/jobs/info/6b29906e095adb9185292943?utm_campaign=Business%20Analyst&utm_source=1103)** | King George, VA, United States | On Site | Dec 24 |
@@ -67,10 +68,10 @@ For a complete list, click the following sortable link below:
 | **[CGS Federal (Contact Government Services)](https://cgsfederal.com/)** | **[Business Process Designer (BPD) – Junior](https://jobright.ai/jobs/info/69c4304133eecf31079457e4?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC | On Site | Dec 23 |
 | **[BDO Canada](http://www.bdo.ca/en/pages/default.aspx)** | **[Business Analyst, BizApps (New Grad) - May 2027 or September 2027](https://jobright.ai/jobs/info/6b2c087da09435ffa576f9ef?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, Ontario, Canada | Hybrid | Dec 23 |
 | **[HM Revenue & Customs](https://www.gov.uk/government/organisations/hm-revenue-customs)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2c2260c59bb841665fbf4f?utm_campaign=Business%20Analyst&utm_source=1103)** | Cardiff, Wales, United Kingdom | Hybrid | Dec 23 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2bf4d93e6a59afa76ca3e3?utm_campaign=Business%20Analyst&utm_source=1103)** | Leeds, England, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2bf4d93e6a59afa76ca3e2?utm_campaign=Business%20Analyst&utm_source=1103)** | Salford, England, United Kingdom | Hybrid | Dec 23 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10bf8933287d37337510?utm_campaign=Business%20Analyst&utm_source=1103)** | Edinburgh, Scotland, United Kingdom | Hybrid | Dec 23 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2bf4d93e6a59afa76ca3e3?utm_campaign=Business%20Analyst&utm_source=1103)** | Leeds, England, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10c87906d2159fe48670?utm_campaign=Business%20Analyst&utm_source=1103)** | Telford, England, United Kingdom | Hybrid | Dec 23 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10bf8933287d37337510?utm_campaign=Business%20Analyst&utm_source=1103)** | Edinburgh, Scotland, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10c97906d2159fe48673?utm_campaign=Business%20Analyst&utm_source=1103)** | Bristol, England, United Kingdom | Hybrid | Dec 23 |
 | **[Optum](https://nm.optum.com)** | **[Eligibility Business Analyst - Remote](https://jobright.ai/jobs/info/6b2bf550b9c5ea21ace09dbb?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 22 |
 | **[Atlas Copco Group](https://www.atlascopcogroup.com)** | **[Business Process Development Trainee (IMPACT Program)](https://jobright.ai/jobs/info/6b2b10ad90afa188b0bd05f7?utm_campaign=Business%20Analyst&utm_source=1103)** | Rock Hill, SC, United States | Hybrid | Dec 22 |
@@ -97,5 +98,4 @@ For a complete list, click the following sortable link below:
 | **[CGI](https://www.cgi.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b183229b018f2dbc216b9ee?utm_campaign=Business%20Analyst&utm_source=1103)** | Arlington, VA, United States | On Site | Dec 18 |
 | **[Fluor Corporation](http://www.fluor.com)** | **[Project Business Analyst I](https://jobright.ai/jobs/info/6b2564508c05d77f412647be?utm_campaign=Business%20Analyst&utm_source=1103)** | Greenville, SC, United States | On Site | Dec 18 |
 | **[Daiichi Sankyo](https://daiichisankyo.us)** | **[Global Business Process Transformation](https://jobright.ai/jobs/info/6b255bd38adab3bec56085e8?utm_campaign=Business%20Analyst&utm_source=1103)** | Basking Ridge, NJ, United States | On Site | Dec 18 |
-| **[Willow Processing](https://www.willowprocessing.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2551c0095adb9185283f3d?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 18 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
