@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Moat Homes](https://www.moat.co.uk)** | **[Procurement Business Administrator](https://jobright.ai/jobs/info/6b2fd07d4eb7c84abdda9ec3?utm_campaign=Business%20Analyst&utm_source=1103)** | Dartford, England, United Kingdom | On Site | Dec 26 |
+| **[Kestrel Yard](https://www.linkedin.com/company/90858281)** | **[Associate Business Analyst](https://jobright.ai/jobs/info/6b2fcd3ba1c613142a3b37c2?utm_campaign=Business%20Analyst&utm_source=1103)** | Austin, TX, United States | Remote | Dec 26 |
 | **[Omnicom](https://www.omc.com)** | **[Business Manager](https://jobright.ai/jobs/info/6ad9d95954bbabbab0710f2b?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | Hybrid | Dec 26 |
 | **[SpaceX](https://www.spacex.com)** | **[Business Operations Analyst (Human Data)](https://jobright.ai/jobs/info/6b120f3516fb26a9adf2f2b8?utm_campaign=Business%20Analyst&utm_source=1103)** | Palo Alto, CA, United States | On Site | Dec 25 |
 | **[Medline](http://www.medline.com/home.jsp)** | **[Assoc Analyst Business Operations](https://jobright.ai/jobs/info/6b11a05c1ea92104b5f82d83?utm_campaign=Business%20Analyst&utm_source=1103)** | Northfield, IL, United States | Hybrid | Dec 25 |
@@ -92,8 +94,8 @@ For a complete list, click the following sortable link below:
 | **[Northwestern University](https://www.northwestern.edu)** | **[Business Coordinator](https://jobright.ai/jobs/info/6b29a8ed095adb918529350e?utm_campaign=Business%20Analyst&utm_source=1103)** | Evanston, IL, United States | On Site | Dec 21 |
 | **[G-III Apparel Group](https://www.giii.com/)** | **[Retail Business Analyst](https://jobright.ai/jobs/info/6b2933b48adab3bec5613a5d?utm_campaign=Business%20Analyst&utm_source=1103)** | New York City, NY, United States | On Site | Dec 21 |
 | **[Embrava](https://www.embrava.com/)** | **[Technical Business Analyst](https://jobright.ai/jobs/info/6b292a4c095adb918528f569?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 21 |
-| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 21 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 21 |
+| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 21 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 21 |
 | **[Public Consulting Group](http://www.publicconsultinggroup.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6aee3116d20350c7a507a373?utm_campaign=Business%20Analyst&utm_source=1103)** | Hawaii, United States | Remote | Dec 20 |
 | **[Windward Risk Managers](https://www.windwardriskmanagers.com)** | **[Business Analyst I, II, III (Personal & Commercial Residential Insurance)](https://jobright.ai/jobs/info/6aee7589c7498922fe0cce7d?utm_campaign=Business%20Analyst&utm_source=1103)** | Alabama, United States | Remote | Dec 20 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
