@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Omnicom](https://www.omc.com)** | **[Business Manager](https://jobright.ai/jobs/info/6ad9d95954bbabbab0710f2b?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | Hybrid | Dec 26 |
 | **[SpaceX](https://www.spacex.com)** | **[Business Operations Analyst (Human Data)](https://jobright.ai/jobs/info/6b120f3516fb26a9adf2f2b8?utm_campaign=Business%20Analyst&utm_source=1103)** | Palo Alto, CA, United States | On Site | Dec 25 |
 | **[Medline](http://www.medline.com/home.jsp)** | **[Assoc Analyst Business Operations](https://jobright.ai/jobs/info/6b11a05c1ea92104b5f82d83?utm_campaign=Business%20Analyst&utm_source=1103)** | Northfield, IL, United States | Hybrid | Dec 25 |
 | **[Amey](https://www.ameydefenceservices.co.uk)** | **[Business Graduate Job Details / ameygroupi](https://jobright.ai/jobs/info/6b120ff7d9699dd7c0d91b19?utm_campaign=Business%20Analyst&utm_source=1103)** | Abingdon, England, United Kingdom | Hybrid | Dec 24 |
@@ -72,8 +73,8 @@ For a complete list, click the following sortable link below:
 | **[HM Revenue & Customs](https://www.gov.uk/government/organisations/hm-revenue-customs)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2c2260c59bb841665fbf4f?utm_campaign=Business%20Analyst&utm_source=1103)** | Cardiff, Wales, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2bf4d93e6a59afa76ca3e3?utm_campaign=Business%20Analyst&utm_source=1103)** | Leeds, England, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2bf4d93e6a59afa76ca3e2?utm_campaign=Business%20Analyst&utm_source=1103)** | Salford, England, United Kingdom | Hybrid | Dec 23 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10c87906d2159fe48670?utm_campaign=Business%20Analyst&utm_source=1103)** | Telford, England, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10bf8933287d37337510?utm_campaign=Business%20Analyst&utm_source=1103)** | Edinburgh, Scotland, United Kingdom | Hybrid | Dec 23 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10c87906d2159fe48670?utm_campaign=Business%20Analyst&utm_source=1103)** | Telford, England, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10c97906d2159fe48673?utm_campaign=Business%20Analyst&utm_source=1103)** | Bristol, England, United Kingdom | Hybrid | Dec 23 |
 | **[Optum](https://nm.optum.com)** | **[Eligibility Business Analyst - Remote](https://jobright.ai/jobs/info/6b2bf550b9c5ea21ace09dbb?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 22 |
 | **[Atlas Copco Group](https://www.atlascopcogroup.com)** | **[Business Process Development Trainee (IMPACT Program)](https://jobright.ai/jobs/info/6b2b10ad90afa188b0bd05f7?utm_campaign=Business%20Analyst&utm_source=1103)** | Rock Hill, SC, United States | Hybrid | Dec 22 |
