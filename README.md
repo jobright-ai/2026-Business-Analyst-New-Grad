@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Townsville City Council](https://www.townsville.qld.gov.au)** | **[Trainee Business (Sustainability & Environmental Services)](https://jobright.ai/jobs/info/6b15b084b9ba3f5e9530191d?utm_campaign=Business%20Analyst&utm_source=1103)** | Townsville, Queensland, Australia | On Site | Dec 28 |
 | **[Qosina](https://www.qosina.com/)** | **[Analyst, Business Systems](https://jobright.ai/jobs/info/6b320ea7241a73c892d47345?utm_campaign=Business%20Analyst&utm_source=1103)** | Ronkonkoma, NY, United States | On Site | Dec 27 |
 | **[Canadian Tire Corporation](https://corp.canadiantire.ca)** | **[Category Business Analyst ( Evergreen)](https://jobright.ai/jobs/info/6a5520c22084cd792b4765e1?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | On Site | Dec 27 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Business Technical Analyst](https://jobright.ai/jobs/info/6b144a33de6c72603b514be5?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | Hybrid | Dec 26 |
@@ -93,5 +94,4 @@ For a complete list, click the following sortable link below:
 | **[Guidehouse](https://guidehouse.com)** | **[DHS Business Analyst](https://jobright.ai/jobs/info/6ac53c90064da25272e15978?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC, United States | On Site | Dec 21 |
 | **[Wipro](https://www.wipro.com/)** | **[BUSINESS ANALYST L3](https://jobright.ai/jobs/info/6b2aa95d82ee6486b0b524a6?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 21 |
 | **[Guardian Recovery](https://www.guardianrecovery.com)** | **[BUSINESS ANALYST](https://jobright.ai/jobs/info/6b171a8e846376c5e53c857a?utm_campaign=Business%20Analyst&utm_source=1103)** | Delray Beach, FL, United States | On Site | Dec 21 |
-| **[Northwestern University](https://www.northwestern.edu)** | **[Business Coordinator](https://jobright.ai/jobs/info/6b29a8ed095adb918529350e?utm_campaign=Business%20Analyst&utm_source=1103)** | Evanston, IL, United States | On Site | Dec 21 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
