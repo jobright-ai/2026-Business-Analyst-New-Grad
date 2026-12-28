@@ -76,8 +76,8 @@ For a complete list, click the following sortable link below:
 | **[HM Revenue & Customs](https://www.gov.uk/government/organisations/hm-revenue-customs)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2c2260c59bb841665fbf4f?utm_campaign=Business%20Analyst&utm_source=1103)** | Cardiff, Wales, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2bf4d93e6a59afa76ca3e3?utm_campaign=Business%20Analyst&utm_source=1103)** | Leeds, England, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2bf4d93e6a59afa76ca3e2?utm_campaign=Business%20Analyst&utm_source=1103)** | Salford, England, United Kingdom | Hybrid | Dec 23 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10bf8933287d37337510?utm_campaign=Business%20Analyst&utm_source=1103)** | Edinburgh, Scotland, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10c87906d2159fe48670?utm_campaign=Business%20Analyst&utm_source=1103)** | Telford, England, United Kingdom | Hybrid | Dec 23 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10bf8933287d37337510?utm_campaign=Business%20Analyst&utm_source=1103)** | Edinburgh, Scotland, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10c97906d2159fe48673?utm_campaign=Business%20Analyst&utm_source=1103)** | Bristol, England, United Kingdom | Hybrid | Dec 23 |
 | **[Optum](https://nm.optum.com)** | **[Eligibility Business Analyst - Remote](https://jobright.ai/jobs/info/6b2bf550b9c5ea21ace09dbb?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 22 |
 | **[Atlas Copco Group](https://www.atlascopcogroup.com)** | **[Business Process Development Trainee (IMPACT Program)](https://jobright.ai/jobs/info/6b2b10ad90afa188b0bd05f7?utm_campaign=Business%20Analyst&utm_source=1103)** | Rock Hill, SC, United States | Hybrid | Dec 22 |
@@ -94,5 +94,4 @@ For a complete list, click the following sortable link below:
 | **[Guardian Recovery](https://www.guardianrecovery.com)** | **[BUSINESS ANALYST](https://jobright.ai/jobs/info/6b171a8e846376c5e53c857a?utm_campaign=Business%20Analyst&utm_source=1103)** | Delray Beach, FL, United States | On Site | Dec 21 |
 | **[Northwestern University](https://www.northwestern.edu)** | **[Business Coordinator](https://jobright.ai/jobs/info/6b29a8ed095adb918529350e?utm_campaign=Business%20Analyst&utm_source=1103)** | Evanston, IL, United States | On Site | Dec 21 |
 | **[G-III Apparel Group](https://www.giii.com/)** | **[Retail Business Analyst](https://jobright.ai/jobs/info/6b2933b48adab3bec5613a5d?utm_campaign=Business%20Analyst&utm_source=1103)** | New York City, NY, United States | On Site | Dec 21 |
-| **[Embrava](https://www.embrava.com/)** | **[Technical Business Analyst](https://jobright.ai/jobs/info/6b292a4c095adb918528f569?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 21 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
