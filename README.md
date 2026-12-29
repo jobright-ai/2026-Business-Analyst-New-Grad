@@ -134,6 +134,4 @@ For a complete list, click the following sortable link below:
 | **[Synechron](http://www.synechron.com)** | **[ICT Business Analyst](https://jobright.ai/jobs/info/6b222093229dc368d4afb699?utm_campaign=Business%20Analyst&utm_source=1103)** | Melbourne, Victoria, Australia | On Site | Dec 15 |
 | **[Censeo Consulting Group](https://www.censeoconsulting.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b221c3419685f257d0accc5?utm_campaign=Business%20Analyst&utm_source=1103)** | Washington, DC, United States | Hybrid | Dec 15 |
 | **[Radius Recycling](https://radiusrecycling.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b21e3181622c669628ff4b8?utm_campaign=Business%20Analyst&utm_source=1103)** | Atlanta, GA, United States | Hybrid | Dec 15 |
-| **[General Atomics Aeronautical Systems](https://ga-asi.com)** | **[Business Process Analyst I](https://jobright.ai/jobs/info/6b21e6727f1a1669054d4312?utm_campaign=Business%20Analyst&utm_source=1103)** | Poway, CA, United States | On Site | Dec 15 |
-| **[General Atomics](http://www.ga.com)** | **[Business Process Analyst I](https://jobright.ai/jobs/info/6b21e670232bf49fe2e7687e?utm_campaign=Business%20Analyst&utm_source=1103)** | Poway, CA, United States | On Site | Dec 15 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
