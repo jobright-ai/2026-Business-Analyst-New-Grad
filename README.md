@@ -77,8 +77,8 @@ For a complete list, click the following sortable link below:
 | **[HM Revenue & Customs](https://www.gov.uk/government/organisations/hm-revenue-customs)** | **[Business Analyst](https://jobright.ai/jobs/info/6b2c2260c59bb841665fbf4f?utm_campaign=Business%20Analyst&utm_source=1103)** | Cardiff, Wales, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2bf4d93e6a59afa76ca3e3?utm_campaign=Business%20Analyst&utm_source=1103)** | Leeds, England, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2bf4d93e6a59afa76ca3e2?utm_campaign=Business%20Analyst&utm_source=1103)** | Salford, England, United Kingdom | Hybrid | Dec 23 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10bf8933287d37337510?utm_campaign=Business%20Analyst&utm_source=1103)** | Edinburgh, Scotland, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10c87906d2159fe48670?utm_campaign=Business%20Analyst&utm_source=1103)** | Telford, England, United Kingdom | Hybrid | Dec 23 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10bf8933287d37337510?utm_campaign=Business%20Analyst&utm_source=1103)** | Edinburgh, Scotland, United Kingdom | Hybrid | Dec 23 |
 | ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6b2c10c97906d2159fe48673?utm_campaign=Business%20Analyst&utm_source=1103)** | Bristol, England, United Kingdom | Hybrid | Dec 23 |
 | **[Atlas Copco Group](https://www.atlascopcogroup.com)** | **[Business Process Development Trainee (IMPACT Program)](https://jobright.ai/jobs/info/6b2b10ad90afa188b0bd05f7?utm_campaign=Business%20Analyst&utm_source=1103)** | Rock Hill, SC, United States | Hybrid | Dec 22 |
 | **[MUFG](https://mufgresearch.com)** | **[GMDA Business Analyst - ITD Planning Team](https://jobright.ai/jobs/info/6b2c4a81a09435ffa5771c4b?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 22 |
@@ -136,5 +136,4 @@ For a complete list, click the following sortable link below:
 | **[Radius Recycling](https://radiusrecycling.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b21e3181622c669628ff4b8?utm_campaign=Business%20Analyst&utm_source=1103)** | Atlanta, GA, United States | Hybrid | Dec 15 |
 | **[General Atomics Aeronautical Systems](https://ga-asi.com)** | **[Business Process Analyst I](https://jobright.ai/jobs/info/6b21e6727f1a1669054d4312?utm_campaign=Business%20Analyst&utm_source=1103)** | Poway, CA, United States | On Site | Dec 15 |
 | **[General Atomics](http://www.ga.com)** | **[Business Process Analyst I](https://jobright.ai/jobs/info/6b21e670232bf49fe2e7687e?utm_campaign=Business%20Analyst&utm_source=1103)** | Poway, CA, United States | On Site | Dec 15 |
-| **[Edgewater Technical Associates, LLC](http://edgewatertech.net)** | **[Business Administrator](https://jobright.ai/jobs/info/6b21c3093e9ec7da8310e0f2?utm_campaign=Business%20Analyst&utm_source=1103)** | Niskayuna, NY, United States | On Site | Dec 15 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
