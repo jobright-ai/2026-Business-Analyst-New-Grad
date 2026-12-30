@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[General Atomics Aeronautical Systems](https://ga-asi.com)** | **[Business Process Analyst](https://jobright.ai/jobs/info/6b21e6727f1a1669054d4312?utm_campaign=Business%20Analyst&utm_source=1103)** | Poway, CA, United States | On Site | Dec 29 |
 | **[General Atomics](http://www.ga.com)** | **[Business Process Analyst](https://jobright.ai/jobs/info/6b21e670232bf49fe2e7687e?utm_campaign=Business%20Analyst&utm_source=1103)** | Poway, CA, United States | On Site | Dec 29 |
 | **[Amey](https://www.ameydefenceservices.co.uk)** | **[Business Graduate Job Details / ameygroupi](https://jobright.ai/jobs/info/6b120ff7d9699dd7c0d91b19?utm_campaign=Business%20Analyst&utm_source=1103)** | Abingdon, England, United Kingdom | Hybrid | Dec 29 |
 | **[CI Financial](https://www.cifinancial.com/ci-financial/)** | **[Junior Business Analyst](https://jobright.ai/jobs/info/6b34430a7705faf5cbe8dc81?utm_campaign=Business%20Analyst&utm_source=1103)** | Burlington, ON, Canada | On Site | Dec 29 |
