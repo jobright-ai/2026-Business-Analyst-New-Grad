@@ -124,5 +124,4 @@ For a complete list, click the following sortable link below:
 | **[MongoDB](https://www.mongodb.com)** | **[Business Operations Analyst](https://jobright.ai/jobs/info/6b2413ce4f423626a864c346?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 17 |
 | **[Aretum](https://www.aretum.com)** | **[Business Systems Analyst I](https://jobright.ai/jobs/info/6af7647de3d8d612bf422ec5?utm_campaign=Business%20Analyst&utm_source=1103)** | Vienna, VA, United States | On Site | Dec 17 |
 | **[Old National Bank](http://www.oldnational.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b04c23058147eafa2995f60?utm_campaign=Business%20Analyst&utm_source=1103)** | Lake Elmo, MN, United States | On Site | Dec 17 |
-| **[The Royal Society](https://royalsociety.org/topics-policy/industry-innovation/enterprise-fund/)** | **[Junior Technical Business Analyst (PowerPlatform)](https://jobright.ai/jobs/info/6b23bb3ad32cd76f641e3bb6?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
