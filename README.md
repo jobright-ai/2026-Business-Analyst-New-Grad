@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Torentify](https://torentify.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b375483d5e448a481eba1f1?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 31 |
 | **[MongoDB](https://www.mongodb.com)** | **[Business Operations Analyst](https://jobright.ai/jobs/info/6b2413ce4f423626a864c346?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 31 |
 | **[Mutual Capital Solutions, Inc.](https://www.mutualcapitalservices.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b36a66d58d1f68124153518?utm_campaign=Business%20Analyst&utm_source=1103)** | Wyalusing, PA, United States | Remote | Dec 31 |
 | **[Arrow Electronics](https://www.arrow.com)** | **[Business Operations Analyst](https://jobright.ai/jobs/info/6b1a096a35e133e07b9c03eb?utm_campaign=Business%20Analyst&utm_source=1103)** | Alpharetta, GA, United States | On Site | Dec 31 |
@@ -116,5 +117,4 @@ For a complete list, click the following sortable link below:
 | **[Procter & Gamble](https://us.pg.com)** | **[Business Technology Analyst,  Researcher- Product and Process Innovator](https://jobright.ai/jobs/info/6b25ad2a8c05d77f41266eeb?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | On Site | Dec 18 |
 | **[onsemi](http://www.onsemi.com)** | **[ANALYST ASSOC, BUSINESS OPERATIONS](https://jobright.ai/jobs/info/6b259478095adb9185286314?utm_campaign=Business%20Analyst&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 18 |
 | **[Fluor Corporation](http://www.fluor.com)** | **[Project Business Analyst I](https://jobright.ai/jobs/info/6b2564508c05d77f412647be?utm_campaign=Business%20Analyst&utm_source=1103)** | Greenville, SC, United States | On Site | Dec 18 |
-| **[Daiichi Sankyo](https://daiichisankyo.us)** | **[Global Business Process Transformation](https://jobright.ai/jobs/info/6b255bd38adab3bec56085e8?utm_campaign=Business%20Analyst&utm_source=1103)** | Basking Ridge, NJ, United States | On Site | Dec 18 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
