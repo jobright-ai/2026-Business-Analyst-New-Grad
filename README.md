@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Procter & Gamble](https://us.pg.com)** | **[Business Technology Analyst, Researcher- Product and Process Innovator](https://jobright.ai/jobs/info/6b37b8e6d5e448a481ebb16d?utm_campaign=Business%20Analyst&utm_source=1103)** | Center, OH, United States | On Site | Jan 01 |
 | **[Corebridge Financial](https://www.corebridgefinancial.com)** | **[Business Analyst/Assistant - Supporting Asia Market](https://jobright.ai/jobs/info/6b209f6de336e7f922a2dd3d?utm_campaign=Business%20Analyst&utm_source=1103)** | Jersey City, NJ, United States | Hybrid | Jan 01 |
 | **[Avanade](http://www.avanade.com)** | **[Analyst, ERP Business Analyst](https://jobright.ai/jobs/info/6b1b3c1db24cbc6d6832cf80?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, Ontario, Canada | Hybrid | Jan 01 |
 | **[Torentify](https://torentify.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b375483d5e448a481eba1f1?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 31 |
