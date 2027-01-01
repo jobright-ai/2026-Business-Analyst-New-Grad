@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Avanade](http://www.avanade.com)** | **[Analyst, ERP Business Analyst](https://jobright.ai/jobs/info/6b1b3c1db24cbc6d6832cf80?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, Ontario, Canada | Hybrid | Jan 01 |
 | **[Torentify](https://torentify.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6b375483d5e448a481eba1f1?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Dec 31 |
 | **[MongoDB](https://www.mongodb.com)** | **[Business Operations Analyst](https://jobright.ai/jobs/info/6b2413ce4f423626a864c346?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 31 |
 | **[Mutual Capital Solutions, Inc.](https://www.mutualcapitalservices.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b36a66d58d1f68124153518?utm_campaign=Business%20Analyst&utm_source=1103)** | Wyalusing, PA, United States | Remote | Dec 31 |
@@ -110,8 +111,8 @@ For a complete list, click the following sortable link below:
 | **[Guardian Recovery](https://www.guardianrecovery.com)** | **[BUSINESS ANALYST](https://jobright.ai/jobs/info/6b171a8e846376c5e53c857a?utm_campaign=Business%20Analyst&utm_source=1103)** | Delray Beach, FL, United States | On Site | Dec 21 |
 | **[Northwestern University](https://www.northwestern.edu)** | **[Business Coordinator](https://jobright.ai/jobs/info/6b29a8ed095adb918529350e?utm_campaign=Business%20Analyst&utm_source=1103)** | Evanston, IL, United States | On Site | Dec 21 |
 | **[Embrava](https://www.embrava.com/)** | **[Technical Business Analyst](https://jobright.ai/jobs/info/6b292a4c095adb918528f569?utm_campaign=Business%20Analyst&utm_source=1103)** | New York, NY, United States | On Site | Dec 21 |
-| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 21 |
-| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 21 |
+| **[3HORIZONS](https://3horizons.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 21 |
+| ↳ | **[Business Analyst](https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 21 |
 | **[Public Consulting Group](http://www.publicconsultinggroup.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6aee3116d20350c7a507a373?utm_campaign=Business%20Analyst&utm_source=1103)** | Hawaii, United States | Remote | Dec 20 |
 | **[Windward Risk Managers](https://www.windwardriskmanagers.com)** | **[Business Analyst I, II, III (Personal & Commercial Residential Insurance)](https://jobright.ai/jobs/info/6aee7589c7498922fe0cce7d?utm_campaign=Business%20Analyst&utm_source=1103)** | Alabama, United States | Remote | Dec 20 |
 | **[Procter & Gamble](https://us.pg.com)** | **[Business Technology Analyst,  Researcher- Product and Process Innovator](https://jobright.ai/jobs/info/6b25ad2a8c05d77f41266eeb?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | On Site | Dec 18 |
