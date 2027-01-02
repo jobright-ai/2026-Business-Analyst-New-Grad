@@ -57,6 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Acturis Limited](https://www.acturis.com/)** | **[Graduate Technical Business Analyst, Insurance Products, Birmingham, 2027](https://jobright.ai/jobs/info/6b384c1dd5e448a481ebca64?utm_campaign=Business%20Analyst&utm_source=1103)** | Birmingham, England, United Kingdom | On Site | Jan 01 |
+| ↳ | **[Graduate Technical Business Analyst, Insurance Products, London, 2027](https://jobright.ai/jobs/info/6b384c1a2b2a00ec06fd17bf?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | On Site | Jan 01 |
+| ↳ | **[Graduate Technical Business Analyst, Birmingham, 2027](https://jobright.ai/jobs/info/6b384c182b2a00ec06fd17be?utm_campaign=Business%20Analyst&utm_source=1103)** | Birmingham, England, United Kingdom | On Site | Jan 01 |
+| ↳ | **[Graduate Technical Business Analyst, London, 2027](https://jobright.ai/jobs/info/6b384c142b2a00ec06fd17bd?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | On Site | Jan 01 |
 | **[Empower](https://driveempower.com/)** | **[Business Analyst](https://jobright.ai/jobs/info/6aa7af282ed333b4ea5cbb70?utm_campaign=Business%20Analyst&utm_source=1103)** | United States | Remote | Jan 01 |
 | **[Procter & Gamble](https://us.pg.com)** | **[Business Technology Analyst, Researcher- Product and Process Innovator](https://jobright.ai/jobs/info/6b37b8e6d5e448a481ebb16d?utm_campaign=Business%20Analyst&utm_source=1103)** | Center, OH, United States | On Site | Jan 01 |
 | **[Corebridge Financial](https://www.corebridgefinancial.com)** | **[Business Analyst/Assistant - Supporting Asia Market](https://jobright.ai/jobs/info/6b209f6de336e7f922a2dd3d?utm_campaign=Business%20Analyst&utm_source=1103)** | Jersey City, NJ, United States | Hybrid | Jan 01 |
@@ -87,5 +91,4 @@ For a complete list, click the following sortable link below:
 | **[Canadian Tire Corporation](https://corp.canadiantire.ca)** | **[Category Business Analyst ( Evergreen)](https://jobright.ai/jobs/info/6a5520c22084cd792b4765e1?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | On Site | Dec 27 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Business Technical Analyst](https://jobright.ai/jobs/info/6b144a33de6c72603b514be5?utm_campaign=Business%20Analyst&utm_source=1103)** | Toronto, ON, Canada | Hybrid | Dec 26 |
 | **[Moat Homes](https://www.moat.co.uk)** | **[Procurement Business Administrator](https://jobright.ai/jobs/info/6b2fd07d4eb7c84abdda9ec3?utm_campaign=Business%20Analyst&utm_source=1103)** | Dartford, England, United Kingdom | On Site | Dec 26 |
-| **[Omnicom](https://www.omc.com)** | **[Business Manager](https://jobright.ai/jobs/info/6ad9d95954bbabbab0710f2b?utm_campaign=Business%20Analyst&utm_source=1103)** | Chicago, IL, United States | Hybrid | Dec 26 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
