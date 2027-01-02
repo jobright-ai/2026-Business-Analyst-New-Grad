@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Smithfield Foods](http://smithfieldfoods.com)** | **[Career Foundation Program (CFP) - Business](https://jobright.ai/jobs/info/6abd06b14ac55253f5d5add5?utm_campaign=Business%20Analyst&utm_source=1103)** | Smithfield, VA, United States | On Site | Jan 02 |
 | **[Procter & Gamble](https://us.pg.com)** | **[Business Technology Analyst, Researcher- Product and Process Innovator](https://jobright.ai/jobs/info/6b38edfdd5e448a481ebd419?utm_campaign=Business%20Analyst&utm_source=1103)** | Center, OH, United States | On Site | Jan 02 |
 | **[Further](https://www.gofurther.com/)** | **[Graduate Program: Entry Level Analyst 2027](https://jobright.ai/jobs/info/6b007e07d1fe3bc162e3c20d?utm_campaign=Business%20Analyst&utm_source=1103)** | Cleveland, OH, United States | Hybrid | Jan 02 |
 | **[ISO New England Inc.](http://www.iso-ne.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b1c0a4fca2a1f46a5942d79?utm_campaign=Business%20Analyst&utm_source=1103)** | Holyoke, MA, United States | Hybrid | Jan 02 |
