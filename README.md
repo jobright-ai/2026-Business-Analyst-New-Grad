@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Procter & Gamble](https://us.pg.com)** | **[Business Technology Analyst, Researcher- Product and Process Innovator](https://jobright.ai/jobs/info/6b38edfdd5e448a481ebd419?utm_campaign=Business%20Analyst&utm_source=1103)** | Center, OH, United States | On Site | Jan 02 |
+| **[Further](https://www.gofurther.com/)** | **[Graduate Program: Entry Level Analyst 2027](https://jobright.ai/jobs/info/6b007e07d1fe3bc162e3c20d?utm_campaign=Business%20Analyst&utm_source=1103)** | Cleveland, OH, United States | Hybrid | Jan 02 |
 | **[ISO New England Inc.](http://www.iso-ne.com)** | **[Business Analyst](https://jobright.ai/jobs/info/6b1c0a4fca2a1f46a5942d79?utm_campaign=Business%20Analyst&utm_source=1103)** | Holyoke, MA, United States | Hybrid | Jan 02 |
 | **[Acturis Limited](https://www.acturis.com/)** | **[Graduate Technical Business Analyst, Insurance Products, Birmingham, 2027](https://jobright.ai/jobs/info/6b384c1dd5e448a481ebca64?utm_campaign=Business%20Analyst&utm_source=1103)** | Birmingham, England, United Kingdom | On Site | Jan 01 |
 | ↳ | **[Graduate Technical Business Analyst, Insurance Products, London, 2027](https://jobright.ai/jobs/info/6b384c1a2b2a00ec06fd17bf?utm_campaign=Business%20Analyst&utm_source=1103)** | London, England, United Kingdom | On Site | Jan 01 |
